@@ -1,0 +1,33 @@
+= Proofing Process =
+
+Proofing is conducted in two stages: a round-robin stage and a wiki stage.
+ * During the round-robin stage, a batch of proofs will be sent around to certain people and then back to Lydia for corrections.  The [wiki:Proofs proofs page] on the wiki will keep track of where the round-robin is up to.
+ * The wiki stage covers everything after that.  It is not batched.  Basically, whenever you notice something wrong, you mark it under that song on the wiki, starting with with the name of the person who has to deal with it.  Then we can all view the complete list of songs to search for our name and see if we need to do anything there.  (See FeedbackProcess.)
+
+= Detail of the Process =
+
+ 1. Our transcribers are to [wiki:transcribe] the songs and [wiki:commit] them into the repository.  Once you have committed a batch of about 20 songs, email Lydia who will post them [wiki:WikiStart here] on our private wiki.  We will be able to place comments there.
+ 1. Transcribers are to send the batch of paper proofs round-robin style as follows (per minutes 17 July 2008)
+   * Lydia - Initial guitar chord check
+   * JohnR - General sensibility check & words
+   * Lieda - Check overall musical aspects
+   * (Lieda will re-send to Lydia for rework if she deems it necessary)
+   * Pieter (or Lieda if Pieter stops) - First general detail check
+   * Lois - detailed corrections [[br]][[br]]They will each note on the [wiki:Proofs wiki proofs page] that they have sent the batch on.  Note that if extra paper is required to correct a particular song, it will be stapled to the initial proofs.
+ 1. They will mark corrections on the paper proofs as they go around and send them directly back to Lydia to apply the corrections.
+ 1. Besides corrections, any feedback that they have for the committee should be entered into the wiki under that song (see FeedbackProcess).
+ 1. When Lydia receives the corrections she will:
+   * make the changes herself
+   * get Hans Berends to double-check the guitar chords
+   * commit them to the repository
+   * update the status of each song on wiki songs page.
+ 1. When finished the corrections, Lydia will:
+   * mark the [wiki:Proofs proofs page] to say she has corrected them
+   * notify the committee that the first stage of proofing is complete for that batch and tell them they have 3 weeks to place further [wiki:FeedbackProcess feedback] on the wiki before final proofing occurs
+ 1. Lydia will wait 3 weeks for committee feedback and make any required changes.
+ 1. After the 3-week committee feedback
+   * Lydia will notify Berwyn and forward all proofing documents in the batch to Lois to double-check.
+   * Berwyn will release the proofs to the public internet (if not copyrighted).
+   * Lois will receive the corrected proofs for double-checking and then she will strike-out that batch on the [wiki:Proofs proofs page].  Any anomalies that she finds, she will post for Lydia on the wiki under that song.
+
+See also FeedbackProcess

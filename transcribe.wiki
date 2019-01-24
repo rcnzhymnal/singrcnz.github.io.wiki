@@ -1,0 +1,7 @@
+= Transcribing Songs =
+
+Transcribe a song into Sibelius using the layout rules specified in the [http://hymnal.rcnz.org.nz/private/trunk/General Layout Rulings].
+
+Note: Make sure you use the RCNZ House Style.  How to do that is documented in the Hymn Layout Rules document in an appendix.
+
+After transcribing, [wiki:commit commit the songs to the repository]

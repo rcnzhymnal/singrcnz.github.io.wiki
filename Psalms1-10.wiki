@@ -1,0 +1,54 @@
+= Psalms 1-10 =
+
+Click here for EditingInstructions for this page.[[br]][[br]]
+
+1: How blest the man who does not walk - [http://hymnal.rcnz.org.nz/public/Songs/psalm001_How_blest_the_man_who_does_not_walk.htm view]
+ * -
+
+
+1b: Blessed is the man; BOW1a - [http://hymnal.rcnz.org.nz/public/Songs/psalm001b_Blessed_is_the_man.htm view]
+ * __~~- Lydia (from Lieda) I don't think the syllables 'the un' should be in Italics at the start of st 3 (and the subsequent places in the same st). it sort of implies it may or may not be sung.  I accept the smaller Italics at the end of St 2 as acceptable.  We want people to start singing 'the ungodly are...' ~~__
+ * __~~(from Lydia) unnecessary with requested change in layout for this one. ~~__
+
+2: Why now do the nations rage - [http://hymnal.rcnz.org.nz/public/Songs/psalm002_Why_now_do_the_nations_rage.htm view]
+ * -
+
+3: O LORD, how are my foes increased - [http://hymnal.rcnz.org.nz/public/Songs/psalm003_O_LORD,_how_are_my_foes_increased!.htm view]
+ * - Lois: I've changed st 4, does the footer need to change to indicate st 4 is from RPC book?
+ * Lydia (from Lois) I've checked the change, but this version that is viewed here seems different from the one under SttL Book Songs/Psalms and Hymns PDFs. That pdf for Ps. 3 has a comma after 'Singing' in the footer credit for st. 4 whereas the one on view here doesn't have the comma. That absence is what made me check the other because I thought I had looked at these. Does it not matter if the correct version doesn't show here? (I do sometimes check changes in this section when they are simple ones for which I don't need to see the pdf layout.)
+ * (from Lois) Lydia checked this, and we don't know the reason, but the pdf is right.
+
+4: O hear my cry, my righteous God - [http://hymnal.rcnz.org.nz/public/Songs/psalm004_O_hear_my_cry,_my_righteous_God.htm view]
+ * -
+
+5: LORD Almighty, hear my words - [http://hymnal.rcnz.org.nz/public/Songs/psalm005_LORD_Almighty,_hear_my_words.htm view]
+ * __~~ Lydia (from Lois) 'Guilty' (stave 1) should be hyphenated Guilt-y.~~__
+ * __~~Lydia (from Lois) And now the numbers and the words at the start of stave 1 are not lined up.~~__
+ * __~~JR (from Lois) I wonder if the author of these words would be amenable to a review of line 4.2? I don't know why I didn't get this on to Psalm review, though I had it written down on some old notes of mine.  It has always seemed funny to me when an object ("those who trust you") comes first and then needs a comma before the verb for clarity. Here a straightforward sentence that fits the metre is an easy solution: Shelter those who trust in you.~~__
+ * __~~Lois (from JR) I couldn't contact David (Saul's experience with Samuel rather put me off) but I have spoken to his versifier and he expresses amenability with this suggestion. The word order here, I suspect, takes its cue from the previous two lines. But I suppose it could agree with the following.~~__
+ * __~~Lydia (from Lois) Change of 4.2 has been agreed to by ctte: Shelter those who trust in you.~~__
+ * __~~Lydia (from Lois) We also need 'rev. 2012' in the footer after the 2008 date. But I need to check the wording before you add this. YES, make it like Ps. 150b with a comma after 2008 and then add "rev. 2012". ~~__ 
+
+ 
+6: LORD, chasten not in anger - [http://hymnal.rcnz.org.nz/public/Songs/psalm006_LORD,_chasten_not_in_anger.htm view]
+ * -
+
+7: O LORD my God, my refuge is in you - [http://hymnal.rcnz.org.nz/public/Songs/psalm007_O_LORD_my_God,_my_refuge_is_in_you.htm view]
+ * -
+
+8: In all the earth - [http://hymnal.rcnz.org.nz/public/Songs/psalm008_In_all_the_earth.htm view]
+ * __~~Lydia (From BH): put st.4 of Ps.8 outside the staves per minutes of 2009-02-26 ~~
+ * ~~Thanks Lydia, I am sure this would be helpful to those who get confused. (from Lieda)~~__
+ * __~~Lieda/Lydia (from Lois) Now one other change is needed. Originally when st. 4 was going to be separate, the ending of stave 4 was going to be used for the last 3 bars (later - add to that the alto note just before the last 3 bars - see below). I think we still need to go to that! ~~__
+ * __~~Lydia (from Lieda) Yes Lois is correct.  Please would you change the last 3 bars of music of st 4 to match the last 3 bars of music of st 1-3.  Thanks~~__
+ * __~~Lydia (from Lois) Let's say the last 3 1/3 bars - picking up that unison alto and melody just before the last 3 bars.~~__
+
+8b: Lord, our Lord, thy glorious name - is no longer included
+ 
+
+9: Wholehearted thanksgiving to you I will bring - [http://hymnal.rcnz.org.nz/public/Songs/psalm009_Wholehearted_thanksgiving_to_you_I_will_bring.htm view]
+ * __~~Lydia (from Lois) I've asked Lieda whether this one needs to have 'adapt.' added for the tune since we are omitting the refrain of the original. I will let you know.~~__
+ * __~~We decided no.~~__
+
+10: O Lord, why do you stand remote - [http://hymnal.rcnz.org.nz/public/Songs/psalm010_O_LORD,_why_do_you_stand_remote.htm view]
+ * -

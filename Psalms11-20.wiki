@@ -1,0 +1,43 @@
+= Psalms 11-20 =
+
+Click here for EditingInstructions for this page.[[br]][[br]]
+
+11: The LORD is my refuge - [http://hymnal.rcnz.org.nz/public/Songs/psalm011_The_LORD_is_my_refuge.htm view]
+ * -
+
+12: Help, LORD, for godly men are few - [http://hymnal.rcnz.org.nz/public/Songs/psalm012_Help,_LORD,_for_godly_men_are_few.htm view]
+ * -
+
+13: How long will you forget me, LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm013_How_long_will_you_forget_me,_LORD.htm view]
+ * -
+
+14: The fool speaks in his heart - [http://hymnal.rcnz.org.nz/public/Songs/psalm014_The_fool_speaks_in_his_heart.htm view]
+ * __~~Lydia (from Lois) The bottom line in the footer about the alt. harm. should be right-justified under the tune  name. Also, remove 'Psalm' in that line since we only need to put '53' after the colon.~~__
+ * __~~Lydia (from Lois) Please spell out AVENUE in the tune name; I know, we had left it for the first printing, but I think it needs to be spelled out as we do for STREET. (I didn't mark this on the proofing psalms I just sent on 29-10-12.)~~__
+ * __~~If you think the footer credits are too close to the tune name, then the only option is really to not spell out AVENUE~~__
+ * __~~Lydia (from Lois) An introduced error: the bracket for the final ending cuts right through the word 'final'. This is ON THE PDF too, not just this scorch version.~~__
+
+15: Who, O LORD, with thee abiding - [http://hymnal.rcnz.org.nz/public/Songs/psalm015_Who,_O_LORD,_with_thee_abiding.htm view]
+ * __~~Ctte: (from Lydia) does the text credit need to say 'alt.' after changing 'in' to 'on'~~__
+
+16: Protect me, O my God - [http://hymnal.rcnz.org.nz/public/Songs/psalm016_Protect_me,_O_my_God.htm view]
+ * -
+
+16b: Protect me, God - [http://hymnal.rcnz.org.nz/public/Songs/psalm016b_Protect_me,_God.htm view]
+ * (from Lois) Note that this layout is not the one in SttL.
+
+17: LORD, hear my righteous plea - [http://hymnal.rcnz.org.nz/public/Songs/psalm017_LORD,_hear_my_righteous_plea.htm view]
+ * -
+
+18: I love you, LORD! - [http://hymnal.rcnz.org.nz/public/Songs/psalm018_I_love_you,_LORD!.htm view]
+ * __~~Lydia (from Lois) Please add bass notes for every syllable in bar 3 and then several places for bass and tenor in stave 3 (a request from Ed). Check all.~~__
+ * __~~Lydia, please put the 'slur' under 'heaven' in st. 5.5.~~__
+
+19: The spacious heavens declare - [http://hymnal.rcnz.org.nz/public/Songs/psalm019_The_spacious_heavens_declare.htm view]
+ * -
+
+19b: The heavens declare thy glory - [http://hymnal.rcnz.org.nz/public/Songs/psalm019b_The_heavens_declare_thy_glory.htm view]
+ * -
+
+20: The Lord answer you when you cry - [http://hymnal.rcnz.org.nz/public/Songs/psalm020_The_LORD_answer_you_when_you_cry.htm view]
+ * -

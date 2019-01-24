@@ -1,0 +1,99 @@
+= BluePH 311-331 =
+
+Click here for EditingInstructions for this page.[[br]][[br]]
+
+We praise thee, O God (BluePH311) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_We_praise_thee,_O_God.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_We_praise_thee,_O_God.pdf download PDF]
+ * - 
+ * __~~Lydia (from Lieda) Some bass clef tails need changing here - stave2, chords3, 5,6; stave 4, chords 2, 10 ~~__
+ * __~~(and from Lois) The only thing I'd say here is that if we are changing those chords in stave 2 we also need to change the surrounding chords (i.e., chords 4 and 7, G octaves);~~__ __~~but then, to be consistent, the G octaves in stave 1 and at the end of stave 2 also need to change.~~__
+ * __~~Lydia (from Lois) In the footer G.I.A. needs to have full stops to be in line with how it is written elsewhere~~__
+ * __ ~~ Lydia (from Lois) In spite of things being crossed out above, I've uncrossed one sentence. I see that the G octaves in stave 1 and at the end of stave 2 were never changed. It really would be more consistent since we have other G octaves changes in this one. Sorry to give you more trouble after you've now changed the footer to meet GIA specs.~~__
+ * __~~Lydia (from Lieda) we missed a tail on page 2, bar 2, first of the bass clef chords with the dotted slur.~~__
+ * __~~Lydia and Lieda (from Lois) This was not missed, though I don't care if Lydia changes it. However, we deliberately left some of those stems when there were dotted slurs - it is much tidier when stems point the same direction when both parts are connected by slurs. Later we started changing them, I know.~~__ 
+
+Come, thou fount of every blessing (BluePH314) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_thou_fount_of_every_blessing.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_thou_fount_of_every_blessing.pdf download PDF]
+ * __~~Lydia (from Lois) In st. 1.3 'sung' would look better moved a bit to the right.~~__
+
+O worship the King, all-glorious above (BluePH315) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_worship_the_King,_all-glorious_above.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_worship_the_King,_all-glorious_above.pdf download pdf]
+ * __~~Lydia and Lois(from Lieda) have left the tails on'G' chords as is. We should include Haydn's initials, at least in the footer - J.M.Haydn~~__
+ * __~~Lydia (from Lieda)  well I did make the comment above and have now discovered that in NPH 333 we have used J. Michael Haydn  - I think we should here too.~~__
+ * __~~Lydia (from Lois) Sorry from both of us, but Lieda had forgotten why we left this as just Haydn (no initials or first names) when we did the proofing. It is unlikely that it is J. Michael Haydn (and maybe not a Haydn at all), so you will have to change it back to just "attr. Haydn".~~__
+ * __~~Lydia (from Lois) Also, the footer needs to have Gardiner's spelled with an 'i' in it. This was marked, but I never picked up that you hadn't corrected it - "whole-word recognition".~~__
+ * __~~Lydia (from Lois) And finally, Lieda and I have agreed to have you spell out William in the footer rather than just W. Gardiner.~~__
+
+Now thank we all our God (BluePH316) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Now_thank_we_all_our_God.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Now_thank_we_all_our_God.pdf download PDF] 
+ * 
+
+Come, thou almighty King (BluePH317) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_thou_almighty_King.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_thou_almighty_King.pdf download pdf]
+ * __~~-  Lois and Lydia,(from Lieda)  Would we be able to include St 4 words in the staves for this one too?~~__
+ * __~~Lois, I've done this, but the words will need re-checking.~~__
+ * __~~Lydia, for corrections see email 7-9-10.~~__
+ * __~~I've looked at this again, and it looks like the words need to be lined up better under the slurs (1st stave) and also centred better in a few spots (that is in the stanza 4 that was added) and st. 4 lined up better at the start of the staves.~~__
+ * __~~Lydia (from Lois) I've checked the above lineups, but the following line-ups are still needed: st. 3.1 move 'wit' left; and the words under the last chord stave 3 need to be centred the same.~~__
+ * __~~Lydia (from Lois) The word 'sov-ereign' has its hyphen missing. I'm not sure when this error came in, but maybe I missed it when I checked the 4th stanza.~~__
+
+Holy, holy, holy (BluePH318) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Holy,_Holy,_Holy!.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Holy,_Holy,_Holy!.pdf download PDF]
+ * __~~- Lois and Lydia, (from Lieda)  I think we need to include the slurs on the descant,  this type of phrasing/expression mark is important to help instrumentalists play music (not just notes)~~__
+ * __~~Lieda/Lydia (from Lois) I've checked these slurs; they are correct as per NPH 249. But I'm wondering, Lieda, whether the bigger slurs on the last part of lines 1, 2, and 3 need to go all the way to the last note of the line since you wanted them for the instruments. (NPH has it as a vocal decant, of course, so they wouldn't go to the end.)~~__
+ * __~~Lydia (from Lois): Also on this one, did I ever mention that the syllable "might" in stave 3 is not centred the same in sts. 1 and 4? I think the st. 4 "might" should move a bit left to be the same as in st. 1.~~__
+ * __~~ Lydia/Lois - Yes I agree with changing the descant slurs as Lois mentioned above.  One other change that Liz and I wondered about was the instrument descant on the last line.  Liz suggested that we change the descant notes in this stave to B (minim) D,D, high G (minim) and high F (minim) as an alternative for these 2 bars.  It seemed to 'sing' better.~~__
+ * __~~Lieda and Lydia (from Lois) These suggested descant notes sound all right to me, as far as I can tell, and no doubt they are better since we've made it an instrumental descant.~~__
+ * __~~ Lydia (from Lieda) need to add alt. to descant in footer.~~__
+
+All glory be to thee, most high (BluePH319) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_All_glory_be_to_thee,_most_high.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_All_glory_be_to_thee,_most_high.pdf download pdf]
+ * __~~Lydia (from Lois): In the footer please change "Hymn" to be lower case as in PH 393.~~__
+ * __~~Lydia (from Lois) I have decided: at the end of st. 3.2 please put a semicolon after 'gather' rather than the comma. I will follow NTrin on this.~~__
+ * __~~Lydia (from Lieda) I think the slur on the bass notes, stave 1, penultimate bar needs to include the 3rd note of the bar, the same in stave 2 on the tenor notes (from Lois - Lieda and I agreed on this at our meeting 10-11-11).  The tails in the Bass clef stave 4, chord 2 and 8 might need changing - your call but chords 9,10 and 13 definitely need to be changed. From Lois: I'd definitely change chords 2 and 8 since you are changing the others in that stave.~~__
+ * __~~Lydia (from Lois) The following still needs to be done: Since you changed chord 13 in stave 4 as Lieda suggested, you will also have to change the same chord at the end of staves 1 and 2.~~__
+
+ * __~~Lydia (from Lois) Please remove all the text info in the footer except for "Latin hymn;". (The rest someone copied from the NPH when proofreading; but we have used PH, which is now supposed to be out of copyright.) ADD "author and translator unknown" to that line.~~__
+ * __~~Lydia (from Lois) And for the tune please put "attr." instead of "Ascribed" in order to be consistent with the word we've used elsewhere.~~__
+
+Safely through another week (BluePH320) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Safely_through_another_week.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Safely_through_another_week.pdf download pdf]
+ * ~~__ - Lydia (from Lieda) L1, St3 - ?hyphen in presence needs centreing.  Could be just how it looks on PDF.__~~
+
+When morning gilds the skies (BluePH322) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_When_morning_gilds_the_skies.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_When_morning_gilds_the_skies.pdf PDF]
+ * __~~Lydia (from Lois) After discussion we are adding a footnote for (only) the word 'repair' in this hymn. Please put the superscript before the punc. in this case. The footnote is: go, return~~__
+
+Father, again in Jesus' name we meet (BluePH323) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Father,_again_in_Jesus'_name_we_meet.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Father,_again_in_Jesus'_name_we_meet.pdf download PDF]
+ * __~~Lydia (from Lieda) Tails in stave 3, chord 6 ~~__
+
+
+God himself is with us (BluePH324) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_God_himself_is_with_us.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_God_himself_is_with_us.pdf download pdf]
+ * __~~Lois and then possibly Lydia(from Lieda) I presume you didn't put the name of the song bundle in Italics, for a reason?~~__
+ * __~~Lydia and Lieda (from Lois) It should be in italics. In fact, it had been in the first round of proofing but somehow got changed, and I didn't pick up on that. ~~__
+
+Lord, dismiss us with your blessing (BluePH325)  - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lord,_dismiss_us_with_thy_blessing.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lord,_dismiss_us_with_thy_blessing.pdf PDF]
+ * - __~~waiting on decision from MSC about minims/crotchets~~__
+
+Saviour, again to thy dear name we raise (BluePH326) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Saviour,_again_to_thy_dear_name_we_raise.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Saviour,_again_to_thy_dear_name_we_raise.pdf download PDF]
+ * -
+
+Praise to the Lord, the Almighty (BluePH327) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_to_the_Lord,_the_Almighty.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_to_the_Lord,_the_Almighty.pdf download pdf]
+ * ~~__- Lydia (from Lieda) Catherine in footer is spelt wrong.__~~
+ * __~~Lydia (from Lieda)  some more tail queries here - Stave 1, bars 3 and 6 - last bass chords; Stave 2, bars 3 and 6, last chords; stave 4, chords 1, 2, 3, and 5 and 6. (from Lois) If changing these others, I would also then change the G octaves in staves 1 and 2, bar 4; I've also added the G octave in stave 4 in addition to what Lieda wrote.~~__
+ * __~~Lydia and Lois (from Lieda) St 4 words within the descant line has an exclamation mark after Praise to the Lord! but it doesn't in the actual SATB lline.  The question is whether in st4, there could be an exclamation at this point.  It would match with the words (I think) But whatever you decide one of the 2 places needs to be altered.~~__
+ * __~~changed descant to match SATB.~~__
+ * __~~Lydia (from Lois) Well, if we want to match things, then descant needs to have an exclamation point at the end of staves 1 and 4. I would make it match the SATB at these end-of-stave points.~~__
+
+My God, how wonderful thou art (BluePH328) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_My_God,_how_wonderful_thou_art.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_My_God,_how_wonderful_thou_art.pdf download pdf]
+ * __~~Lydia (from Lieda) Lois and I looked at this and decided that we could add the composers first name to the footer - He is Thomas Turton.~~__
+
+O love of God, how strong and true (BluePH329) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_love_of_God,_how_strong_and_true.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_love_of_God,_how_strong_and_true.pdf download PDF]
+ * __~~- Lydia (from Lieda) the taiols of the first 2 chords in the bass need to go up.  I know that it doesn't do that in other versions but this is one of the 'errors' that was picked up by my music teacher when I showed him our Psalm selections.~~__
+
+O Jesus, we adore thee (BluePH330) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_Jesus,_we_adore_thee.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_Jesus,_we_adore_thee.pdf download pdf]
+ * __~~Lydia (from Lieda)stave 4, chord 5 the tenor tail needs to be longer! and (from Lois) the same chord in stave 2, 3rd chord from the end.~~__
+
+O come, O come, Emmanuel (BluePH331) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_come,_O_come,_Emmanuel.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_come,_O_come,_Emmanuel.pdf download pdf]
+ * __~~Ctte (from LH): The PH seems to be the only place 'olden' is used (st. 2). Other wordings also seem to use 'in ancient times' rather than 'in olden' time; also another wording, cyber, which I highly recommend, is 'in ancient times once gave the law' rather than 'in ancient times didst give the law.~~__
+ * __~~Lydia: Changes agreed to at ctte 1-10-09 were: 'in ancient times' rather than 'in olden time'; and change 6th st. to "O come, Desire of nations, bind..." and add a footnote (d) for Desire of nations, Hag. 2:7.~~__
+ * __~~Lydia (from Mum): I'm pretty sure that the 'd' for the footnote should be after nations, since 'Desire of nations' is a phrase as a whole that refers to Christ; in any case, the phrase comes from Haggai. And I think we should put AV after the Haggai reference like the ctte asked you to do on PH 448 since this wording is only in the AV. (In the NASB the meaning is actually something different!)~~__
+ * __~~Lydia: Also, did you intend to spell out Haggai? The other Bible books are abbreviated in the footnotes.~~__
+ * __~~Lydia: Last but not least, I think I'll have to do some re-thinking about the capitalisation on this one. There are many names that refer to Christ. But don't change anything yet; I'll have to do more homework.~~__
+
+ * __~~Lydia (from Lois) Okay, I've reviewed the capitals on this one, finally, after coming to more understanding of our 'rule'. Please capitalise the following: st. 3.1 'Branch'; st. 4.1 'Bright and Morning Star'.~~__
+ * __~~Lydia (from Lois) When you make other changes, you could also change to John M. Neale in the footer rather than spelling out his middle name. That is mostly what we have used in the transcriptions from the PH.~~__
+ * __~~Lydia (from Lieda) tail in stave 3, chord 4. Could you even out the bass and soptano crotchets on chords 6-8 please? (meaning those chords in stave 1, I believe - Lois)~~__
+ * __~~Lydia (from Lois) And of course there is always something more. A couple of the superscripts need to be moved slightly: stanza 4 - move 'b' slightly to right so that it is not over the comma (this seemed to change when you added the capitals to this line); st. 5 - I think the 'c' could be a bit closer to the exclam. mark; st. 6 - there should be a bit more space after the 'd' before 'bind'; the 'd' possibly could be closer to the comma while not getting on top of it, but that may be an illusion - just giving it space afterwards may make it look right.~~__
+ * __~~can't really change the space after the 'd' in stanza 6 without giving a full extra space which is too much, so it's just closer to the comma.~~__

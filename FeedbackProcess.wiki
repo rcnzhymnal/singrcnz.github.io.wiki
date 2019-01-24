@@ -1,0 +1,18 @@
+= Feedback Process =
+
+Also see how this ties into the ProofingProcess
+
+Feedback will be placed under each song on the [wiki:WikiStart wiki].  Each bullet line of feedback will be prefixed with the person or committee who must action it.  The following are possible prefixes.  '''''Make sure you type them exactly''''' so we can search for feedback that we have to do (append a single surname letter to John):
+
+ * Andrea: put corrections here for Andrea to correct (not for first round-robin corrections)[[br]]
+ * JohnR: put feedback here for formatting subcommittee or John Rogers[[br]]
+ * Ctte: put feedback here that has to go to the full committee[[br]]
+ * Lydia: put comments on playback speed here[[br]]
+ * Andrea: put corrections here[[br]]
+ * <name>: put feedback here for a particular person to act on.[[br]]
+
+If you place feedback for a specific person, you should also email them to let them know that you have done so.  If it is for the full ctte, we will review these before each meeting.
+
+When you have finished dealing with the feedback or correction, you '''''must''''' edit the relevant wiki page and strike it out.  You do this by placing !~~ at the start and end of the text. (Note that if you place !~~ after an exclamation mark (!), then you must put a space after the ! like so !~~line! !~~ or it won't work.)  It is ''important'' that you strike it out instead of deleting it so that Lois can go back to check that it was implemented properly.  You can also go back to check that your own correction was dealt with.
+
+At any point, Lois can go back through the struck-out feedback and verify that it has been implemented properly.  When she has done that she will underline the struck-out text by putting two underline characters !__ at the start and end of the text.  (This looks a bit like double-strikeout.)

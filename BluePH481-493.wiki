@@ -1,0 +1,51 @@
+= BluePH 481-493 =
+
+Click here for EditingInstructions for this page.[[br]][[br]]
+
+O perfect love (PH481) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_perfect_love.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_perfect_love.pdf download pdf]
+ * __~~Lydia (from Lois) Change stem direction on two chords in the bass clef near the end of stave 2.~~__
+ * __~~Lydia (from Lois) Also, we are making a couple of changes after proofreading this same music for NPH 524; this may contradict earlier decisions on PH 481. First of all, on those same two chords that need the stem direction changed we would like you to add a small note, E, an octave above the bass E in both chords. Then we would like you to change the tune name in the footer back to O PERFECT LOVE; we've done a bit more research and do not want to leave off the 'O'.~~__
+
+We give thee but thine own (PH482) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_We_give_thee_but_thine_own.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_We_give_thee_but_thine_own.pdf download pdf]
+ * -
+
+Come, ye that fear Jehovah (PH483) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_ye_that_fear_Jehovah.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come,_ye_that_fear_Jehovah.pdf PDF]
+ * Lieda (for the record) I did mention to JR that you suggested some word changes, but we particularly discussed "all kingdom" verses a change to "all kingdoms". He sees it as poetic (licence?), standing for God's rule (all rule, power, glory); he thought it was better to leave unless we change the rest of the hymn (and I don't see the need for the latter). I then asked Bruce what he thought about the singular 'kingdom'.  He has never had any problem with it because he says that "kingdom of God" in scripture is often used as a substitute for "rule of God". So, status quo.
+
+Lead on, O King eternal (PH 484) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lead_on,_O_King_eternal.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lead_on,_O_King_eternal.pdf download pdf]
+ * -
+
+God, the Father of your people (PH 487) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_God,_the_Father_of_your_people.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_God,_the_Father_of_your_people.pdf download pdf]
+ * ~~__Ctte (from Lois) Lieda asked on proofing copies whether we put an Amen at the end of this one (which now has two sts. from NPH)? I think probably not, NPH and NTrin don't, but what does anyone else say? I guess the difference is that it is a benediction rather than a doxology, but what does that tell us?~~__
+ * __~~(From JR) But then it is a prayed benediction so it would seem to me as though it should have the AMen.~~__
+ * __~~(From BH) I think it is a tack-on and shouldn't be there.  We sing plenty of prayers without amens.__~~
+ * ~~__(from Lois) Conclusion: no Amen__~~
+ * __~~ From Lieda  An Amen is not a 'tack-on'  It is a statement that means ' so let it be'.  I don't agree with Berwyn at all.  we sing this hymn as a doxology and always use an Amen.  It is the congregations last breath at the end of a service.  I still think it needs and Amen.  It doesn't feel right to not have an Amen at the end of the service.__~~ 
+ * __~~Lydia (from Lieda) I would like to see the tails directions changed in the bass clef in bars 1,2, 5 and 6.  There is room.~~__
+ * ~~__Re the Amen, do we sing plenty of prayers not adding amens? Perhaps we do in the Pss. Nevertheless, I think I still agree with Lieda: it is a prayer and therefore should have an Amen. When I think about it more, it's a bit of an odd fish. It's a blessing, which we have always understood should only be given by the minister to the people, as he stands in the position of God speaking to his people in the worship service. Hence, with the same words without an Amen (only you changed to we/us) its character as a prayer is not so quickly apparent; hence it can easily sound like the blessing is being given by the people to the people - odd in every way. Since the wording is so close to the spoken benediction by the minister, I think it must have the Amen, thus helping to give it the character of a prayer. (I suppose you could also argue that when the minister gives it he also says Amen. True. Which again makes we wonder about a sung benediction at all.)__~~
+ * ~~__Lydia (from Lois) The conclusion - in case you missed the obvious - is that you should add an 'Amen'. Make it interesting (just joking.)__~~
+ 
+ * __~~Lydia (from Lois) The commas need to be removed in the text footer after st. 1 and after st. 2.~~__
+ * __~~ Lydia (from Lois) Please change some stems for consistency in this one. Stave 1, a chord in each of the last 2 bars; stave 3, a G octave near the end (might as well change it too since we're changing others); and stave 5, the last chord in the Amen and also in the previous bar.~~__
+ * __~~ Lydia (from Lieda) also needs guitar chords G and D above A-men.~~__
+
+
+Now blessed be Jehovah God (PH488) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Now_blessed_be_Jehovah_God.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Now_blessed_be_Jehovah_God.pdf download pdf]
+ * __~~ Lydia (from Lois) See Tune Index for further copyright info that needs to go into the footer.~~__
+
+Hear our prayer, O Lord (PH489) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Hear_our_prayer,_O_Lord.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Hear_our_prayer,_O_Lord.pdf download pdf]
+ * __~~Lydia ( from Lieda) I was going to let the tailo direction stay, but I think the first 2 chords in bass clef of 3rd full bar should be changed, infact the chord before these should be too, as in PH.~~__
+
+Praise ye the Lord (PH490) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_ye_the_Lord.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_ye_the_Lord.pdf PDF]
+ * -
+
+Glory be to the Father (PH491) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_be_to_the_Father.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_be_to_the_Father.pdf download pdf]
+ * ~~__Lieda (from Lois) I forgot to ask you about this in the email. I have had Lydia put the two composers names after the tune name for the two versions since the tune name is the same.  GLORIA PATRI (GREATOREX) and GLORIA PATRI (MEINEKE).  Does that sound okay? We have done this in other places where two composers have given the same name to their tune (or someone has).__~~
+ * ~~__From Lieda - that's fine.  I'll adjust the HTI accordingly__~~
+
+Praise God, from whom all blessings flow (PH493) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_God,_from_whom_all_blessings_flow.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_God,_from_whom_all_blessings_flow.pdf download pdf]
+ * ~~__Lydia (from Lieda)  We forgot to add the descant composer n the footer of this selection.  It was written by R.Vaughan Williams 1953.  (I have added the copyright details to the Tune index under STTL - Title, tune and metre page.  It is held by Oxford University Press.)__~~
+ * __~~Lieda (from Lois) Isn't this descant now out of copyright? It was copyrighted 1953, and also Ralph V. Williams has been dead 50 years.~~__
+ * __~~Lois and Lydia (from Lieda) You are right, the descant is now out of copyright.  However when we use the composers name we should include all his names in full - Ralph Vaughan Williams - Ralph is his christian name and Vaughan Williams (without a hyphen) is his surname.~~__
+ * __~~Lydia (from Lieda)  Can you redistribute the notes in the final 'bar' a bit differently.  The last bar looks rather squashed.  Perhaps this will be one where we can have it laid our over 2 pages - with the trumpet line at the top of the next page and then a shorter doxology on the bottom of that page. e.g. BOW 529.  Then we/you could change the layout of the words and music to 4 lines?  Also Ralph Vaughn Williams, in the footer, needs another 'a' in it = Vaughan~~__
+ * 

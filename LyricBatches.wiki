@@ -1,0 +1,16 @@
+= Lyric Proofing Batches =
+
+Lyric transcribers, when you send out a batch of lyrics to proof, they have to go round-robin style to Margaret Thompson->Lieda->Lois.  Make sure you list the batch of proofs here. List the songs that you sent in that batch and then notate that you sent it to the next person (e.g. Lieda). Lieda will mark them up and send them on to the next, etc. Something like this:
+
+eg: BluePH310-400 except [391, 395]:
+ * eg: from Bex to Lieda ...
+ * to Lois ... 
+
+Now over to you below:
+ * Batches 10-13 completed by Margaret Thompson. At this point with Lois/Bruce for some possible formatting but will send to Lieda later.
+ * Batches 14 and 15a and 15b from Rebekah (typist) to Margaret on approx. 18-4-12.
+
+ * Batches 10-15b proofread by Margaret and by Lois (recorded 17-7-13)
+ * Batches 16-24 finished by Margaret, Lieda, and Lois (recorded 17-7-13)
+ * Batches 25-29 finished by Margaret and Lieda (recorded 17-7-13)
+ * Batch 30 finished by Margaret
