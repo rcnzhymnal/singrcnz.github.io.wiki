@@ -10,7 +10,7 @@ Feedback will be placed under each song on the [[Home| wiki]].  Each bullet line
 *Ctte: put feedback here that has to go to the full committee<br>
 *Lydia: put comments on playback speed here<br>
 *Andrea: put corrections here<br>
-*<name>: put feedback here for a particular person to act on.<br>
+*<nowiki><name></nowiki>: put feedback here for a particular person to act on.<br>
 
 If you place feedback for a specific person, you should also email them to let them know that you have done so.  If it is for the full ctte, we will review these before each meeting.
 
