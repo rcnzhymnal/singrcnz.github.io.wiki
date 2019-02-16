@@ -9,7 +9,7 @@ Name your songs like the other ones in the [http://hymnal.rcnz.org.nz/public/Son
 #If no file is present for a particular Psalm, that Psalm nubmer will be listed as "Coming".  If you'd like it to be listed as coming but with a title, simply create an empty file called "psalmXXX_This_is_the_Title.sib.coming"
 #Each .sib file must have a matching "psalmXXX_This_is_the_Title.htm" file that can be created with Berwyn's script "scorcher.py -q *.sib"
 
-If you are technically inclined enough to be able to install python, you can run the automatic web page generator from the parent directory.  It is "python ListSongs.py" which takes the content of Header.htm and appends all the songs, creating the hymns page file called start.htm
+If you are technically inclined enough to be able to install python, you can run the automatic web page generator from the parent directory.  It is "python website.py" which generates all the song lists and creates the website start page called Start.htm
 
 
 
