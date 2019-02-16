@@ -1,9 +1,14 @@
-= Microsoft Office Versions held by Committee members =
+
+== Microsoft Office Versions held by Committee members ==
 
 Excel:
- * JR: 2003 SP3
- * LH: 97 SR-2
- * BH: 2007 SP2
- * EH: 2003 (desktop); 97 (Bevan's laptop)
- * JG:
- * LB: Excel 2002 and open office 3
+*JR: 2003 SP3
+*LH: 97 SR-2
+*BH: 2007 SP2
+*EH: 2003 (desktop); 97 (Bevan's laptop)
+*JG:
+*LB: Excel 2002 and open office 3
+
+
+
+{{TracNotice|{{PAGENAME}}}}

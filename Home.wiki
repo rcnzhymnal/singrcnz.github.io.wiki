@@ -1,17 +1,18 @@
-= NZ Psalter Hymnal Wiki =
+<!-- This wiki was converted from Trac by https://www.mediawiki.org/w/index.php?oldid=2103135 -->
+== NZ Psalter Hymnal Wiki ==
 
 [http://hymnal.rcnz.org.nz/private/trunk Main Working Repository] (or [http://hymnal.rcnz.org.nz/trac/browser/trunk repository with change tracking])
 | SttL book [http://hymnal.rcnz.org.nz/public/Songs Psalms ] / [http://hymnal.rcnz.org.nz/public/Hymns Hymns]
 | [http://hymnal.rcnz.org.nz/public/start.htm Public Website]
-| [wiki:EmailAddresses Committee Contacts]
+| [[EmailAddresses| Committee Contacts]]
 
-List things to [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81M2RiNTRiY2Z3&hl=en_GB Review Later] [[br]]
+List things to [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81M2RiNTRiY2Z3&hl=en_GB Review Later] <br>
 Note [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81NGhwa2trM2d0&hl=en_GB singers' feedback] on hymnal
 
-View the [wiki:ProofingProcess Proofing Process] and [wiki:FeedbackProcess Feedback Process][[br]]
-or [wiki:transcribe Notes for Transcribers]
+View the [[ProofingProcess| Proofing Process]] and [[FeedbackProcess| Feedback Process]]<br>
+or [[transcribe| Notes for Transcribers]]
 
-[wiki:Copyright Copyright details here]
+[[Copyright| Copyright details here]]
 | [https://docs.google.com/document/d/15rftV7Lyxbl9CGfZEdsLjpTW-rp3TfRqnUCUPx2D560/edit?hl=en_GB Copyright collaboration]
 | [https://docs.google.com/document/d/1HzybkUhsDlqkuVdfjoBgGAnAE2mJqrAqEnGZ1Dd3wKI/edit Indexes list]
 | [https://docs.google.com/document/d/1iAKcfjjx9mjLJHJc5e0F6eij7_GNj1dVW_2DalxZie4/edit Acknowledgements]
@@ -22,36 +23,121 @@ Draft of hymnbook:  [http://hymnal.rcnz.org.nz/public/Hymns/SingtotheLord7.pdf S
 Hymnbook including front and back pages: [http://hymnal.rcnz.org.nz/public/Hymns/SingtotheLord13.pdf Sing to the Lord13]
 [http://hymnal.rcnz.org.nz/public/Hymns/SttL%20Second%20Edition%202018-12-18.pdf Sing to the Lord 2nd printing]
 
-== Song Status ==
+=== Song Status ===
 
-|| Psalm || [wiki:Psalms1-10 1-10] || [wiki:Psalms11-20 11-20] || [wiki:Psalms21-30 21-30] || [wiki:Psalms31-40 31-40] || [wiki:Psalms41-50 41-50] || [wiki:Psalms51-60 51-60] || [wiki:Psalms61-70 61-70] || [wiki:Psalms71-80 71-80]
-|| Psalm || [wiki:Psalms81-90 81-90] || [wiki:Psalms91-100 91-100] || [wiki:Psalms101-110 101-110] || [wiki:Psalms111-118 111-118] || [wiki:Psalm119 119] || [wiki:Psalms120-130 120-130] || [wiki:Psalms131-140 131-140] || [wiki:Psalms141-150 141-150] 
+{| border=1 class="simple"
+! Psalm 
+! [[Psalms1-10| 1-10]] 
+! [[Psalms11-20| 11-20]] 
+! [[Psalms21-30| 21-30]] 
+! [[Psalms31-40| 31-40]] 
+! [[Psalms41-50| 41-50]] 
+! [[Psalms51-60| 51-60]] 
+! [[Psalms61-70| 61-70]] 
+! [[Psalms71-80| 71-80]]
+|- 
+|  Psalm 
+|  [[Psalms81-90| 81-90]] 
+|  [[Psalms91-100| 91-100]] 
+|  [[Psalms101-110| 101-110]] 
+|  [[Psalms111-118| 111-118]] 
+|  [[Psalm119| 119]] 
+|  [[Psalms120-130| 120-130]] 
+|  [[Psalms131-140| 131-140]] 
+|  [[Psalms141-150| 141-150]]
+|}
 
-[[br]]
 
-|| BluePH: || [wiki:BluePH1-310 BluePH1-310] || [wiki:BluePH311-331 PH311-331] || [wiki:BluePH332-349 PH332-349] || [wiki:BluePH350-380 PH350-380] || [wiki:BluePH381-400 PH381-400] || [wiki:BluePH401-420 PH401-420] || [wiki:BluePH421-449 PH421-449] || [wiki:BluePH450-480 PH450-480] || [wiki:BluePH481-493 PH481-493]  
+<br>
 
-[[br]]
+{| border=1 class="simple"
+! BluePH: 
+! [[BluePH1-310| BluePH1-310]] 
+! [[BluePH311-331| PH311-331]] 
+! [[BluePH332-349| PH332-349]] 
+! [[BluePH350-380| PH350-380]] 
+! [[BluePH381-400| PH381-400]] 
+! [[BluePH401-420| PH401-420]] 
+! [[BluePH421-449| PH421-449]] 
+! [[BluePH450-480| PH450-480]] 
+! [[BluePH481-493| PH481-493]]
+|}
 
-|| Transcriber: || Lesley || Rebekah || Lydia || Lydia || Jeremy || Rebekah || Rebekah || Rebekah ||
-|| Book of Worship: || [wiki:BOW1-150 BOW1-150]|| [wiki:BOW151-171 BOW151-220] || [wiki:BOW221-250 BOW221-250] || [wiki:BOW251-300 BOW251-300] || [wiki:BOW301-350 BOW301-350] ||[wiki:BOW351-400 BOW351-400] || [wiki:BOW401-450 BOW401-450] || [wiki:BOW450-499 BOW450-499] || [wiki:BOW500-end BOW500-end]
 
-[[br]]
+<br>
 
-|| Transcriber: || Lydia || Jeremy ||
-|| NPH: || [wiki:NPH151-300 NPH151-300] || [wiki:NPH301-End NPH301-End] ||
+{| border=1 class="simple"
+! Transcriber: 
+! Lesley 
+! Rebekah 
+! Lydia 
+! Lydia 
+! Jeremy 
+! Rebekah 
+! Rebekah 
+!colspan=2| Rebekah 
+|- 
+|  Book of Worship: 
+|  [[BOW1-150| BOW1-150]]
+|  [[BOW151-171| BOW151-220]] 
+|  [[BOW221-250| BOW221-250]] 
+|  [[BOW251-300| BOW251-300]] 
+|  [[BOW301-350| BOW301-350]] 
+| [[BOW351-400| BOW351-400]] 
+|  [[BOW401-450| BOW401-450]] 
+|  [[BOW450-499| BOW450-499]] 
+|  [[BOW500-end| BOW500-end]]
+|}
 
-[[br]]
 
-|| Transcriber: || Rebekah || Rebekah
-|| Trinity: || [wiki:OTrin-NTrin NTrin] || [wiki:OTrin OTrin]
+<br>
 
-[[br]]
+{| border=1 class="simple"
+! Transcriber: 
+! Lydia 
+! Jeremy 
+|- 
+|  NPH: 
+|  [[NPH151-300| NPH151-300]] 
+|  [[NPH301-End| NPH301-End]] 
+|}
 
-|| Transcriber: || Lydia || Lydia || Lydia || Jeremy ||
-|| New Submissions: || [wiki:NSubs1-100 NSubs1-100] || [wiki:Nsubs101-200 Nsubs101-200] || [wiki:Nsubs201-300 Nsubs201-300] || [wiki:Nsubs301-400 Nsubs301-400] ||
 
-== Round Robin Status ==
+<br>
 
-Here is the [wiki:Proofs proofing status of songs] and their round-robin batches (to go JohnR->JohnG->Lieda->Lois) [[br]]
-Here is the [wiki:LyricBatches proofing status of lyrics] and their round-robin batches (to go Rebekah->Lieda->Lois)
+{| border=1 class="simple"
+! Transcriber: 
+! Rebekah 
+! Rebekah
+|- 
+|  Trinity: 
+|  [[OTrin-NTrin| NTrin]] 
+|  [[OTrin| OTrin]]
+|}
+
+
+<br>
+
+{| border=1 class="simple"
+! Transcriber: 
+! Lydia 
+! Lydia 
+! Lydia 
+! Jeremy 
+|- 
+|  New Submissions: 
+|  [[NSubs1-100| NSubs1-100]] 
+|  [[Nsubs101-200| Nsubs101-200]] 
+|  [[Nsubs201-300| Nsubs201-300]] 
+|  [[Nsubs301-400| Nsubs301-400]] 
+|}
+
+
+=== Round Robin Status ===
+
+Here is the [[Proofs| proofing status of songs]] and their round-robin batches (to go JohnR->JohnG->Lieda->Lois) <br>
+Here is the [[LyricBatches| proofing status of lyrics]] and their round-robin batches (to go Rebekah->Lieda->Lois)
+
+
+
+{{TracNotice|{{PAGENAME}}}}

@@ -1,6 +1,7 @@
-= NSubs =
 
-Click here for EditingInstructions for this page.[[br]][[br]]
+== NSubs ==
+
+Click here for EditingInstructions for this page.<br><br>
 
 Creator of the earth and skies -
 
@@ -32,5 +33,4 @@ How deep the Father's love for us -
 
 
 
-
-
+{{TracNotice|{{PAGENAME}}}}

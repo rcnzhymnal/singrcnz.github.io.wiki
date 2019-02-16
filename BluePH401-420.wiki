@@ -1,76 +1,81 @@
-= BluePH 401-420 =
 
-Click here for EditingInstructions for this page.[[br]][[br]]
+== BluePH 401-420 ==
+
+Click here for EditingInstructions for this page.<br><br>
 
 Glorious things of thee are spoken (PH 402) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glorious_things_of_thee_are_spoken.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glorious_things_of_thee_are_spoken.pdf download pdf]
- * ~~__JohnR (from Lois): Are you sure 'quench' is the best footnote for the word 'assuage'? I looked a long time before I found a dictionary with 'quench' as one of the definitions or synonyms. (To me 'assuage' doesn't quite mean 'quench'.) Here are some synonyms: mitigate or alleviate (those won't help most people!); relieve or satisfy. The Grace Praise (Reformed Baptist) hymnbook footnotes assuage as "quench or satisfy".  How about doing it that way?__~~
- * ~~__From JohnR; I would be happy with that: "quench or satisfy"__~~
- * ~~__JohnR (from Lois): I have asked Lydia to remove the term 'alt' from the footer for the text. These are the standard words, and most books don't say 'alt.' However, there is one line I find in just a couple of older books, but by no means all; it may be an alteration. I wonder if A&M might have already altered it back in the 1800s to the following, st. 4.3: "Fading is the world's best pleasure, all its boasted pomp and show." Isn't that better than "Fading is the worldling's pleasure, all his boasted pomp and show"? Anyway, I don't know which was the original. My 1983 A&M has the "worldling" words.__~~
- * ~~__From JohnR; Not sure I can answer the question what is original either. NPH Handbook doesn't tell us. Only NPH, HfTC and A&M (1924 & 1964 words only) have "world's best". All others - Trinity Old, HoF, CW, CH - have "worlding's". I seem to have lost my BoW. That is certainly what I am used to and I rather like it - and I think we all know what a worldling is and if the young people don't, just ask them what a halfling is and they'll get the idea. I can also think of difficulties saying the world's best pleasures are fading but not that the worldling's pleasures are fading.__~~
- * ~~__(from Lois) OK, we'll leave as is. That comparison with halfling is a good one too.__~~
- * ~~__Lydia (from Lieda) L1B1 (LH: I think L1B2 is what is meant here), L2B2,L4B2 (LH: only the 1st chord is necesssary) bass clef tails need to go up - they don't look right and there is room; Remove the note about the descant in the footer;  In the version with tune AUSTRIA the dotted crotchets at the start of L1,L2,L3B2 need more space. (LH: not sure about all of these - see what you think, Lydia.)__~~
- * ~~__(from Lydia) I've given L2 dotted crotched a bit more space so it's consistent with L1.  But I would rather not change the others as word spacing is then interfered with.  Other books don't necessarily give the dotted crotchet extra (see PH402).__~~
+*<s><u>JohnR (from Lois): Are you sure 'quench' is the best footnote for the word 'assuage'? I looked a long time before I found a dictionary with 'quench' as one of the definitions or synonyms. (To me 'assuage' doesn't quite mean 'quench'.) Here are some synonyms: mitigate or alleviate (those won't help most people!); relieve or satisfy. The Grace Praise (Reformed Baptist) hymnbook footnotes assuage as "quench or satisfy".  How about doing it that way?</u></s>
+*<s><u>From JohnR; I would be happy with that: "quench or satisfy"</u></s>
+*<s><u>JohnR (from Lois): I have asked Lydia to remove the term 'alt' from the footer for the text. These are the standard words, and most books don't say 'alt.' However, there is one line I find in just a couple of older books, but by no means all; it may be an alteration. I wonder if A&M might have already altered it back in the 1800s to the following, st. 4.3: "Fading is the world's best pleasure, all its boasted pomp and show." Isn't that better than "Fading is the worldling's pleasure, all his boasted pomp and show"? Anyway, I don't know which was the original. My 1983 A&M has the "worldling" words.</u></s>
+*<s><u>From JohnR; Not sure I can answer the question what is original either. NPH Handbook doesn't tell us. Only NPH, HfTC and A&M (1924 & 1964 words only) have "world's best". All others - Trinity Old, HoF, CW, CH - have "worlding's". I seem to have lost my BoW. That is certainly what I am used to and I rather like it - and I think we all know what a worldling is and if the young people don't, just ask them what a halfling is and they'll get the idea. I can also think of difficulties saying the world's best pleasures are fading but not that the worldling's pleasures are fading.</u></s>
+*<s><u>(from Lois) OK, we'll leave as is. That comparison with halfling is a good one too.</u></s>
+*<s><u>Lydia (from Lieda) L1B1 (LH: I think L1B2 is what is meant here), L2B2,L4B2 (LH: only the 1st chord is necesssary) bass clef tails need to go up - they don't look right and there is room; Remove the note about the descant in the footer;  In the version with tune AUSTRIA the dotted crotchets at the start of L1,L2,L3B2 need more space. (LH: not sure about all of these - see what you think, Lydia.)</u></s>
+*<s><u>(from Lydia) I've given L2 dotted crotched a bit more space so it's consistent with L1.  But I would rather not change the others as word spacing is then interfered with.  Other books don't necessarily give the dotted crotchet extra (see PH402).</u></s>
 
 Lord, speak to me, that I may speak (PH404) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lord,_speak_to_me,_that_I_may_speak.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Lord,_speak_to_me,_that_I_may_speak.pdf download pdf]
- * -
+*-
 
 Comfort, comfort ye my people (PH406) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Comfort,_comfort_ye_my_people.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Comfort,_comfort_ye_my_people.pdf download pdf]
- * __~~Lydia (from Lieda) tenor tails on "C's" could be a little shorter in tave 2, second half and last on stave 3.  The C in the first stave is better.  The others are running into the words a bit more.~~__
+*<u><s>Lydia (from Lieda) tenor tails on "C's" could be a little shorter in tave 2, second half and last on stave 3.  The C in the first stave is better.  The others are running into the words a bit more.</s></u>
 
 Guide me, O thou great Jehovah (PH407) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Guide_me,_O_thou_great_Jehovah.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Guide_me,_O_thou_great_Jehovah.pdf download pdf]
 
- * ~~__Ctte (from Lois): Do we need to footnote the word "want"??? We were asked what we mean when we ask God to feed us until we don't want any more - isn't that a bit of an affront? I wonder how many of us think about this when we sing this hymn.__~~
-  * __~~from Lieda - I think that people also need to think about things otherwise they will stop thinking!  I don't think a footnote is necessary.~~__
-  * __~~from Lois again: Yes, we want them to think - but isn't that why we put footnotes in some cases? I do wonder how many people realise what the word 'want' means, whether in PH 407 or in the 23rd Psalm! Do we need to teach?~~__
-  * __~~from Berwyn: Hmmmm.  'Want' in this context means "State of extreme poverty": "For want of bread he died". These days we would say 'need'. We shouldn't footnote it 'need' though because then people will think we're just reinterpreting the hymn.  Perhaps footnote it "in poverty".~~__
-  * __~~From JohnR; Dear, dear me. We are indeed in poverty. Meaning is usage Berwyn, not necessarily the letter of the law, or dictionary. Want here simply means lack, as also in Ps.23, which everybody sings. SO indeed, as Lieda, if we remove all need to think people will not think! If you really must, then lack, or need. Oh, la, la. I am glad I shall be departing just about when we are reduced compltely to baby-talk!__~~
+*<s><u>Ctte (from Lois): Do we need to footnote the word "want"??? We were asked what we mean when we ask God to feed us until we don't want any more - isn't that a bit of an affront? I wonder how many of us think about this when we sing this hymn.</u></s>
+**<u><s>from Lieda - I think that people also need to think about things otherwise they will stop thinking!  I don't think a footnote is necessary.</s></u>
+**<u><s>from Lois again: Yes, we want them to think - but isn't that why we put footnotes in some cases? I do wonder how many people realise what the word 'want' means, whether in PH 407 or in the 23rd Psalm! Do we need to teach?</s></u>
+**<u><s>from Berwyn: Hmmmm.  'Want' in this context means "State of extreme poverty": "For want of bread he died". These days we would say 'need'. We shouldn't footnote it 'need' though because then people will think we're just reinterpreting the hymn.  Perhaps footnote it "in poverty".</s></u>
+**<u><s>From JohnR; Dear, dear me. We are indeed in poverty. Meaning is usage Berwyn, not necessarily the letter of the law, or dictionary. Want here simply means lack, as also in Ps.23, which everybody sings. SO indeed, as Lieda, if we remove all need to think people will not think! If you really must, then lack, or need. Oh, la, la. I am glad I shall be departing just about when we are reduced compltely to baby-talk</u></s>
 
- * ~~__from Lois: Conclusion - no footnote for 'want'.  Thanks, everyone, for your input.__~~
+*<s><u>from Lois: Conclusion - no footnote for 'want'.  Thanks, everyone, for your input.</u></s>
  
- * ~~__JohnR (from Lois): What does it mean "death of death, and hell's destruction, land me safe..."? I presume we are calling Jehovah the "Death of death"? And are we also calling him the Destruction of hell"? In other words, should both of those words Death and Destruction be capitalised? Both NPH and NTrin capitalise them.__~~ 
- * ~~__From JohnR; Yes, we are saying that Jesus is the death of death and destruction of hell (for the believer), but I don't think that requires death and destruction to be capitalised. Death is capitalised because it begins a new sentence. Bread & Deliverer in sts 1&2 are common terms/names of God/Christ in Scripture. But we don't need to see death and destruction as a name of Christ. It is poetry and we can see it as an elided sentence - (he is the) death of death, etc. My take.__~~
- * ~~__From Lois:  Hmm, this may take some more discussion. In the first place, "death" is not the start of a new sentence unless we change it to be that (as NPH); most books do not start a new sentence there because the first and second halves of the st. are closely related. But starting a sentence and capitalising "Death" is an idea; it would solve half the question. I think I'll ask for that.__~~ 
- * ~~__Further on this, both "Death of death" and "hell's Destruction" are not just names but are "vocative", John, to use your earlier idea to me about how to decide capitals - that is, they are vocative IF my meaning above is correct, which you have concurred with.__~~
- * ~~__Hmm, from JR this time! I am sorry Lois but I have not read carefully. You are right on both points in this latest post - re beginning a new sentence (not) and the vocative. You are right, and making the sentence begin with Death doesn't help us - because they are vocatives, so we would still have destruction to deal wtih. I agree with you then.__~~
+*<s><u>JohnR (from Lois): What does it mean "death of death, and hell's destruction, land me safe..."? I presume we are calling Jehovah the "Death of death"? And are we also calling him the Destruction of hell"? In other words, should both of those words Death and Destruction be capitalised? Both NPH and NTrin capitalise them.</u></s> 
+*<s><u>From JohnR; Yes, we are saying that Jesus is the death of death and destruction of hell (for the believer), but I don't think that requires death and destruction to be capitalised. Death is capitalised because it begins a new sentence. Bread & Deliverer in sts 1&2 are common terms/names of God/Christ in Scripture. But we don't need to see death and destruction as a name of Christ. It is poetry and we can see it as an elided sentence - (he is the) death of death, etc. My take.</u></s>
+*<s><u>From Lois:  Hmm, this may take some more discussion. In the first place, "death" is not the start of a new sentence unless we change it to be that (as NPH); most books do not start a new sentence there because the first and second halves of the st. are closely related. But starting a sentence and capitalising "Death" is an idea; it would solve half the question. I think I'll ask for that.</u></s> 
+*<s><u>Further on this, both "Death of death" and "hell's Destruction" are not just names but are "vocative", John, to use your earlier idea to me about how to decide capitals - that is, they are vocative IF my meaning above is correct, which you have concurred with.</u></s>
+*<s><u>Hmm, from JR this time! I am sorry Lois but I have not read carefully. You are right on both points in this latest post - re beginning a new sentence (not) and the vocative. You are right, and making the sentence begin with Death doesn't help us - because they are vocatives, so we would still have destruction to deal wtih. I agree with you then.</u></s>
 
- * ~~__(From JR): Leave the punctuation as is (because making the first line a complete sentence begs the qn who is being addressed) and capitalise Death and Destruction.__~~  
+*<s><u>(From JR): Leave the punctuation as is (because making the first line a complete sentence begs the qn who is being addressed) and capitalise Death and Destruction.</u></s>  
 
- * __~~Lydia (from Lois): This one does have some obvious stem changes that are needed. Stave 2: change the G octave stem of the first chord since both G octaves in stave 1 are pointing up. And the last chord has the stem going up when it should be down. (From Lieda) Do you think the tenor tails in stave3, bar 1, first set of quavers should go down?  ~~__
- * __~~Lydia (from Lois) And while you're changing anyway, in the 3rd stave in the descant please leave more space between 'of' and 'prais' in both cases. It looks like 'prais' is not centred but is actually to the left, so for a start that could change.~~__
+*<u><s>Lydia (from Lois): This one does have some obvious stem changes that are needed. Stave 2: change the G octave stem of the first chord since both G octaves in stave 1 are pointing up. And the last chord has the stem going up when it should be down. (From Lieda) Do you think the tenor tails in stave3, bar 1, first set of quavers should go down?  </s></u>
+*<u><s>Lydia (from Lois) And while you're changing anyway, in the 3rd stave in the descant please leave more space between 'of' and 'prais' in both cases. It looks like 'prais' is not centred but is actually to the left, so for a start that could change.</s></u>
 
 Great is thy faithfulness (PH408) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Great_is_thy_faithfulness.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Great_is_thy_faithfulness.pdf download pdf]
- * __~~Lydia (from Lieda) Last bar L1 and first bar L# the crotchets need to be more evenly spaced please.  top of page2,L1 and the same chord in bass clef of penultimate bar tails need to go up;  You can remove the comma in the tune metre.~~__
- * __~~(from Lydia) Actually, the spacing on the last bar L1 of the crotchets is even in the treble clef.  It only looks uneven in the bass because of the side by side note.~~__
+*<u><s>Lydia (from Lieda) Last bar L1 and first bar L# the crotchets need to be more evenly spaced please.  top of page2,L1 and the same chord in bass clef of penultimate bar tails need to go up;  You can remove the comma in the tune metre.</s></u>
+*<u><s>(from Lydia) Actually, the spacing on the last bar L1 of the crotchets is even in the treble clef.  It only looks uneven in the bass because of the side by side note.</s></u>
 
 
 Come to the Saviour now (PH410) - 
- * __~~possibles list only
- * (from Lois) now omitted~~__
+*__~~possibles list only
+*(from Lois) now omitted~~__
 
 How firm a foundation (PH411) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_How_firm_a_foundation.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_How_firm_a_foundation.pdf download pdf]
- * ~~__Ctte (from Lois): In my proofing I've noticed that all other books seems to have 'righteous' instead of 'gracious' in st. 2.4.  I still always think 'righteous' because that's how I've sung it in the past; that is also in Isaiah 41:10. I don't see any reason why PH would have changed it (an error?), and NPH changes it back to 'righteous'. Is everyone happy if we change this to the standard rendering?__~~
- * ~~__(From JR) I'm happy with that.  Ditto BH.__~~
- * FOLLOWING DISCUSSION HERE FOR THE RECORD: Committee (from Lieda) The pronoun in this seem to be mixed up.  In the first stanza we sing about 'your faith' and 'to you who for refuge....'  then in st 2 - 3 all the pronouns change to 'thee' and 'thy'.  Interestingly it's the same in PH. I would like to suggest we modernise the pronouns for st 2-4?
- * Lieda (from Lois) Yes, the hymn was written with the pronouns this way. The 1st st. is plural (you/ye), with the writer talking to the saints collectively. Beginning in st. 2 there are extensive quotations from Isa. 41 and 43. In these sts. the author addresses the individual (as in Isa.). Of course, we lose this plural/sing. distinction in later Bible translations. I personally love the 'thee' and 'thou' in this hymn, so I better leave it to others to consider whether to update pronouns. (Do we need it for understanding?) I think I'm going to go back to using the KJV in my old age. 
- * All (from JohnR) And there are a fair few pronouns in the quotation from Isaiah. Lieda, try singing the third line of st.2 with modern pronouns; or the third of st.3; I'm sure the older pronouns are easier to say. I don't know whether I'm just antsy, but surely thee/thou/thy have a crisper sound and come off the tongue more easily & cleanly than you/your.
+*<s><u>Ctte (from Lois): In my proofing I've noticed that all other books seems to have 'righteous' instead of 'gracious' in st. 2.4.  I still always think 'righteous' because that's how I've sung it in the past; that is also in Isaiah 41:10. I don't see any reason why PH would have changed it (an error?), and NPH changes it back to 'righteous'. Is everyone happy if we change this to the standard rendering?</u></s>
+*<s><u>(From JR) I'm happy with that.  Ditto BH.</u></s>
+*FOLLOWING DISCUSSION HERE FOR THE RECORD: Committee (from Lieda) The pronoun in this seem to be mixed up.  In the first stanza we sing about 'your faith' and 'to you who for refuge....'  then in st 2 - 3 all the pronouns change to 'thee' and 'thy'.  Interestingly it's the same in PH. I would like to suggest we modernise the pronouns for st 2-4?
+*Lieda (from Lois) Yes, the hymn was written with the pronouns this way. The 1st st. is plural (you/ye), with the writer talking to the saints collectively. Beginning in st. 2 there are extensive quotations from Isa. 41 and 43. In these sts. the author addresses the individual (as in Isa.). Of course, we lose this plural/sing. distinction in later Bible translations. I personally love the 'thee' and 'thou' in this hymn, so I better leave it to others to consider whether to update pronouns. (Do we need it for understanding?) I think I'm going to go back to using the KJV in my old age. 
+*All (from JohnR) And there are a fair few pronouns in the quotation from Isaiah. Lieda, try singing the third line of st.2 with modern pronouns; or the third of st.3; I'm sure the older pronouns are easier to say. I don't know whether I'm just antsy, but surely thee/thou/thy have a crisper sound and come off the tongue more easily & cleanly than you/your.
 
- * __~~Lydia (from Lieda) in stave 2, stanza 3, could you make a slightly bigger space between words 'sufficient shall...'  Thanks.~~__
+*<u><s>Lydia (from Lieda) in stave 2, stanza 3, could you make a slightly bigger space between words 'sufficient shall...'  Thanks.</s></u>
 
- * __~~Lydia (from Lois) Lieda and I are changing the tune info to "American traditional melody" - remove part about Funk's music book and date. Sorry to change that, but we have reasons.~~__
+*<u><s>Lydia (from Lois) Lieda and I are changing the tune info to "American traditional melody" - remove part about Funk's music book and date. Sorry to change that, but we have reasons.</s></u>
 
 I heard the voice of Jesus say (PH413) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_I_heard_the_voice_of_Jesus_say.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_I_heard_the_voice_of_Jesus_say.pdf download pdf]
- * __~~Lydia (from Lieda)  Last line, stanza 3, 'traveling' should have one 'l' only.-~~__
- * __~~Actually, I think British English has two l's in this case.~~__
- * CONCLUSION(from Lois) Yes, the British spelling is two l's. That's why we changd it from the PH.
+*<u><s>Lydia (from Lieda)  Last line, stanza 3, 'traveling' should have one 'l' only.-</s></u>
+*<u><s>Actually, I think British English has two l's in this case.</s></u>
+*CONCLUSION(from Lois) Yes, the British spelling is two l's. That's why we changd it from the PH.
 
 O God, great Father (PH415) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_God,_great_Father.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_God,_great_Father.pdf download pdf]
- * ~~__Lydia (from Lois) Note in the subs document that there are two changes in words (in sts 2 and 3) from what the NPH 274 has.__~~ 
+*<s><u>Lydia (from Lois) Note in the subs document that there are two changes in words (in sts 2 and 3) from what the NPH 274 has.</u></s> 
 
 Our children, Lord, in faith and prayer (PH416) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Our_children,_Lord,_in_faith_and_prayer.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Our_children,_Lord,_in_faith_and_prayer.pdf PDF]
- * -
+*-
 
 Saviour, like a shepherd lead us (PH417) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Saviour,_like_a_shepherd_lead_us.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Saviour,_like_a_shepherd_lead_us.pdf PDF]
- * -
+*-
 
-__~~The Lord our God in mercy spoke (PH419) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_The_Lord_our_God_in_mercy_spoke.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_The_Lord_our_God_in_mercy_spoke.pdf PDF]~~__
- * - omitted
+<u><s>The Lord our God in mercy spoke (PH419) - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_The_Lord_our_God_in_mercy_spoke.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_The_Lord_our_God_in_mercy_spoke.pdf PDF]</s></u>
+*- omitted
+
+
+
+{{TracNotice|{{PAGENAME}}}}

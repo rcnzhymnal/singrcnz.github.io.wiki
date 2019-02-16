@@ -1,74 +1,79 @@
-= Psalm 119 =
 
-Click here for EditingInstructions for this page.[[br]][[br]]
+== Psalm 119 ==
+
+Click here for EditingInstructions for this page.<br><br>
 
 119v1: Blessed are those - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v001_Blessed_are_those.htm view]
-  * -
+**-
 
 119v9: How can the young keep their life pure? - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v009_How_can_the_young_keep_their_life_pure.htm view]
- * -
+*-
 
 119v17: Do good to me - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v017_Do_good_to_me.htm view]
- * -
+*-
 
 119v25: My soul is laid low - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v025_My_soul_is_laid_low.htm view]
- * __~~Lydia (from Lois) If you've made changes on these psalms already, I missed marking a stem change on the last bass chord in the 2nd stave.~~__
+*<u><s>Lydia (from Lois) If you've made changes on these psalms already, I missed marking a stem change on the last bass chord in the 2nd stave.</s></u>
 
 119v25b: Here I lie, my soul clings to the dust - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v025b_Here_I_lie,_my_soul_clings_to_the_dust.htm view]
- * -
+*-
 
 119v33: Teach me, O LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v033_Teach_me,_O_LORD.htm view]
- * -
+*-
 
 119v41: May your unfailing love come to me - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v041_May_your_unfailing_love_come_to_me.htm view]
- * -
+*-
 
 119v49: LORD, your word to me remember - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v049_LORD,_your_word_to_me_remember.htm view]
- * -
+*-
 
 119v57: Thou art my portion, LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v057_Thou_art_my_portion,_LORD.htm view]
- * -
+*-
  
 119v65: LORD, you have dealt well - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v065_LORD,_you_have_dealt_well.htm view]
- * -
+*-
 
 119v73: Your hands have fashioned me - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v073_Your_hands_have_fashioned_me.htm view]
- * -
+*-
 
 119v81: My soul for thy salvation faints - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v081_My_soul_for_thy_salvation_faints.htm view]
- * -
+*-
 
 119v89: Eternal is your word, O LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v089_Eternal_is_your_word,_O_LORD.htm view]
- * -
+*-
 
 119v97: How I love thy law - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v097_How_I_love_thy_law.htm view]
- * -
+*-
 
 119v105: Your word's a lamp - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v105_Your_word's_a_lamp.htm view] 
- * - all words in staves - [http://hymnal.rcnz.org.nz/public/Songs/Psalms%20and%20Hymns%20PDF/psalm119v105_Your_word%27s_a_lamp.pdf PDF]
- * __~~Lydia (from Lois) I see the last set of words in stave one need to be lined up.~~__
- * __~~Sorry, the PDF link was to the wrong file, and the words weren't lined up in that version.~~__
+*- all words in staves - [http://hymnal.rcnz.org.nz/public/Songs/Psalms%20and%20Hymns%20PDF/psalm119v105_Your_word%27s_a_lamp.pdf PDF]
+*<u><s>Lydia (from Lois) I see the last set of words in stave one need to be lined up.</s></u>
+*<u><s>Sorry, the PDF link was to the wrong file, and the words weren't lined up in that version.</s></u>
 
 119v113: The double-minded I abhor - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v113_The_double-minded_I_abhor.htm view]
- * -
+*-
 
 119v121: I have followed truth and justice - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v121_I_have_followed_truth_and_justice.htm view]
- * - 
+*- 
 
 119v129: Your statutes, LORD, are wonderful - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v129_Your_statutes,_LORD,_are_wonderful.htm view]
- * -
+*-
 
 119v137: O LORD, you are the Righteous One - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v137_O_LORD,_you_are_the_Righteous_One.htm view]
- * -
+*-
  
 119v145: O LORD, my earnest cry - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v145_O_LORD,_my_earnest_cry.htm view]
- * -
+*-
 
 119v153: Look on my suffering - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v153_Look_on_my_suffering.htm view]
- * -
+*-
 
 119v161: Though rulers hound me - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v161_Though_rulers_hound_me.htm view]
- * -
+*-
 
 119v169: Let my cry come before you - [http://hymnal.rcnz.org.nz/public/Songs/psalm119v169_Let_my_cry_come_before_you.htm view]~~
- * -
+*-
+
+
+
+{{TracNotice|{{PAGENAME}}}}

@@ -1,20 +1,21 @@
-= Feedback from Singers =
+
+== Feedback from Singers ==
 
 As singers give you feedback, list it here.
 
-== General comments ==
+=== General comments ===
 
 BH impression: we've lost some of the brightness of the blue PH.  Fewer tunes are light.  It's partly because we have chosen longer tunes to set to the whole Psalm: a drawback of trying to set whole psalms to one tune.  I'm not sure we can do anything about this unless we were to go back through and add in some more, lighter 'b' versions where we've lost some good ones.
 
 BH impression: more importantly, I have the impression that we've been sloppy on poetry in a number of cases, and it gives the book a hacked-together feeling.  Things like words or lines that don't quite rhyme, or only sometimes rhyme, or turns of phrase that have a cringe factor "how unpoetic".  Or phrases that don't quite fit.  I call them Wardisms -- though I can't really blame him exclusively.  I think JR, JG and myself have all contributed to the problem.  That's why I'm suggesting changes to my own Ps. 77.  The old Blue Psalter was much more careful in these respects than we have been.  And now I see why.  We need to be very careful.
 
 
-== Specific psalms ==
+=== Specific psalms ===
 
 8: (from Lois) Each time we have sung this in small groups people have stumbled going from the end of stave 2 of st. 3 to the 3rd stave of st. 3: Because there are fewer stanzas, one jumps to singing the end of st. 2 again because it is the second-to-last stanza in the second half of the music. We have a blank page, and I recall Ps. 8 once had a second page in the transcription; would that help?
 
 22: My God, my God - [http://hymnal.rcnz.org.nz/public/Songs/psalm022_My_God,_my_God.htm view]
- * Martha de Graaf suspects this tune is too hard to learn.  Veronica says it's the jumps in the last line.  However, our Bible-study group had no trouble whatsoever.
+*Martha de Graaf suspects this tune is too hard to learn.  Veronica says it's the jumps in the last line.  However, our Bible-study group had no trouble whatsoever.
 
 37: Strong negative reactions to tune from some older members.  Martha de Graaf says it's too catchy & sticks in your head.  Cor Moolenaar doesn't like the way line one ends.
 
@@ -22,3 +23,6 @@ BH impression: more importantly, I have the impression that we've been sloppy on
 
 128: Lydia says now I know that you probably don't really want to talk about psalms again, but I will still mention my fears about the tune on Psalm 128.  It's a lovely tune, but I think people will struggle to sing it.  There are three extraordinarily large jumps - an octave on the first line, a tenth! on the second line, and a 7th (awkward as well as large) on the last line.  Andrew and I as fairly musical struggle to hit the right notes exactly on when we sing this ourselves.
 
+
+
+{{TracNotice|{{PAGENAME}}}}

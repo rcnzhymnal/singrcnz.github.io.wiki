@@ -1,17 +1,22 @@
-= Committing songs into the repository =
+
+== Committing songs into the repository ==
 
 Before you commit your newly transcribed Sibelius file into the repository, you need to prepare it properly.  If you don't then it will not be viewable on the website.  Follow these steps:
 
- * Make sure you have [wiki:CheckOut checked out] the existing songs repository from the internet.  If you don't know what an svn checkout is then look [wiki:CheckOut here].
- * Open your transcribed sibelius file
- * Choose the Sibelius export option (in the file menu).  Export it for a web page.
- * Make absolutely sure you tick the boxes that allow printing and saving.
- * You need to follow very specific rules to name the song like the others.  [wiki:NamingRules Here are the rules].
- * This will create a .htm file which is useless to you - delete it.
- * It will also save and updated .sib file for use on the web.  Take this file and move it into the Songs folder where you checked out the repository.
- * Once your .sib file is in the Songs folder, right-click it and select "SVN Add" from the menu.  Click OK in the window that pops up.  Now you have added your sib file to your computer's local copy of the repository.
- * Before you commit your local copy of the repository to the internet, you should update your local repository from the internet to capture any changes that others have made.  Do this by right-clicking on the Songs folder (or any of the empty space within that folder) and select "SVN Update".
- * Now commit your local copy of the repository to the internet.  Right-click the Songs folder (or any of the empty space within that folder) and choose "SVN Commit".
- * When it asks you for a log message, type in something about what you did to the song.  In this case, "Transcribed a new song"
+*Make sure you have [[CheckOut| checked out]] the existing songs repository from the internet.  If you don't know what an svn checkout is then look [[CheckOut| here]].
+*Open your transcribed sibelius file
+*Choose the Sibelius export option (in the file menu).  Export it for a web page.
+*Make absolutely sure you tick the boxes that allow printing and saving.
+*You need to follow very specific rules to name the song like the others.  [[NamingRules| Here are the rules]].
+*This will create a .htm file which is useless to you - delete it.
+*It will also save and updated .sib file for use on the web.  Take this file and move it into the Songs folder where you checked out the repository.
+*Once your .sib file is in the Songs folder, right-click it and select "SVN Add" from the menu.  Click OK in the window that pops up.  Now you have added your sib file to your computer's local copy of the repository.
+*Before you commit your local copy of the repository to the internet, you should update your local repository from the internet to capture any changes that others have made.  Do this by right-clicking on the Songs folder (or any of the empty space within that folder) and select "SVN Update".
+*Now commit your local copy of the repository to the internet.  Right-click the Songs folder (or any of the empty space within that folder) and choose "SVN Commit".
+*When it asks you for a log message, type in something about what you did to the song.  In this case, "Transcribed a new song"
 
 Next time you make a change to the file with Sibelius, you do not have to go through the Sibelius export and SVN Add procedure.  Simply open the file, change it, and close it.  Then right-click and do "SVN Commit" as before, and type in a suitable message.
+
+
+
+{{TracNotice|{{PAGENAME}}}}

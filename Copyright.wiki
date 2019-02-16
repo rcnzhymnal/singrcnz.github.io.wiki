@@ -1,19 +1,20 @@
-= Copyrights Page =
+
+== Copyrights Page ==
 
 You can view the [https://docs.google.com/document/d/15rftV7Lyxbl9CGfZEdsLjpTW-rp3TfRqnUCUPx2D560/edit?hl=en_US current activities relating to copyright work here]. Any committee member is free to comment in this document.
 
-== Notes on copyright ownership ==
+=== Notes on copyright ownership ===
 
- 1. Altered public domain tunes will become copyright the committee if altered significantly (to reduce total royalty cost).
- 1. We will put a note in the hymnal that these selections may be copied freely, but alterations must be referred to us. '''LOIS 3-2-14''': Hmm, we didn't put this note.
- 1. Altered copyrighted text or music will be listed as altered, but the original author will retain copyright.
+#Altered public domain tunes will become copyright the committee if altered significantly (to reduce total royalty cost).
+#We will put a note in the hymnal that these selections may be copied freely, but alterations must be referred to us. '''LOIS 3-2-14''': Hmm, we didn't put this note.
+#Altered copyrighted text or music will be listed as altered, but the original author will retain copyright.
 
-== Copyright Notes by Source ==
+=== Copyright Notes by Source ===
 
 '''CRC Publications who are now called Faith Alive Christian Resources:''' Allowed to use all of these as we wish for a 5 year term or, until our final version is published, at the same rate we pay other publishers.  (The same is implied for internet and magazine publication).  We are to include the following copyright line associated with each of the songs: “(c) 1987, Faith Alive Christian Resources, Grand Rapids, Michigan, USA. Used by permission.”  We also asked about a number of songs from the 1987 PH:
- * 6, 13, 14, 26, 42, 48, 50, 52, 53 (These tunes are public domain – CRC owns text, not music)
- * 60, 65, 66, 69,94 (These are public domain) '''NOTE from LOIS''' 3-2-14: I wonder why these were called public domain here. Already in the Provisional we listed them as copyright in the footers. And when we asked for permission for the hymnal itself, Faith Alive did not say anything different - they gave permission and included them in what we paid.
- * Andrea also apparently asked for two from the 1976 PH which are now also in the public domain.
+*6, 13, 14, 26, 42, 48, 50, 52, 53 (These tunes are public domain – CRC owns text, not music)
+*60, 65, 66, 69,94 (These are public domain) '''NOTE from LOIS''' 3-2-14: I wonder why these were called public domain here. Already in the Provisional we listed them as copyright in the footers. And when we asked for permission for the hymnal itself, Faith Alive did not say anything different - they gave permission and included them in what we paid.
+*Andrea also apparently asked for two from the 1976 PH which are now also in the public domain.
 
 In fact, CRC confirmed for us that all of the Blue PH material is now public domain.
 
@@ -24,27 +25,31 @@ In fact, CRC confirmed for us that all of the Blue PH material is now public dom
 '''Helder:''' Allowed to use Psalm 47 provided it is accompanied by “a proper acknowledgement and suitable copyright notice” – also on the internet.  Probably so with other songs also, but we need to ask specifically for each.  He asked for a courtesy copy of the printed hymnal.
 
 '''Jubilate Hymns:''' Allowed per list below.  Cost: 12.5% pro rata at printing or 6 monthly on sales
- * BOW 1a words and tune permitted.
+*BOW 1a words and tune permitted.
 Internet publication not allowed for these.  Magazine publication allowed with royalty.
 
 '''Rejoice:''' Allowed to use up to 5 songs without permission or fee.  Source must be noted as ‘Rejoice!', Hymnbook of the Presbyterian Church of Australia, G.P.O. Box 100, Sydney 2001, Australia.
 
 '''RPC:''' Permission must be requested on their form.  Cost: nothing.
- * 31E-G permitted to public domain tune Ewing.  Internet and magazine publication allowed for this song.
+*31E-G permitted to public domain tune Ewing.  Internet and magazine publication allowed for this song.
 
 '''ScotN:''' Allowed to use words as recorded in this document, but they would like to be informed of any changes we make, which should also be marked in our hymnal as having been altered.  Cost: nothing.  Specific tunes/words allowed as follows:
- * Ps. 19 wording parts must not be marked as theirs.
- * Huddersfield is public domain.
- * Exultation allowed with no charge for this tune
- * 268: Awaiting approval.
+*Ps. 19 wording parts must not be marked as theirs.
+*Huddersfield is public domain.
+*Exultation allowed with no charge for this tune
+*268: Awaiting approval.
 These may be published on the internet if it is stated that they are for private use only and for public use purely for evaluation until the final publication is available.
 
 '''Ward:''' Allowed to use all words verbatim.  Cost: two copies of the final publication.  Changes to some words are approved as follows
- * Ps. 3
- * Ps. 12
- * Ps. 19
- * Ps. 22
- * Ps. 29
- * Ps. 32
+*Ps. 3
+*Ps. 12
+*Ps. 19
+*Ps. 22
+*Ps. 29
+*Ps. 32
 A copyright message along these lines must be included in the book.  Internet or magazine publication is also allowed with the same notice:
   Psalms XX, XX*, XX are taken by permission from The Complete Book of Psalms for Singing with Study Notes (published 1991 by the Presbyterian Church of Eastern Australia, 358 Mountain Hwy, Wantirna, Victoria 3152).  Those marked with an asterisk have been amended with the kind permission of Rev Dr Rowland S. Ward, the copyright holder.
+
+
+
+{{TracNotice|{{PAGENAME}}}}

@@ -1,39 +1,44 @@
-= Psalms 120-130 =
 
-Click here for EditingInstructions for this page.[[br]][[br]]
+== Psalms 120-130 ==
+
+Click here for EditingInstructions for this page.<br><br>
 
 120: I cried in trouble to the LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm120_I_cried_in_trouble_to_the_LORD.htm view]
- * -
+*-
 
 121: To the hills I lift mine eyes - [http://hymnal.rcnz.org.nz/public/Songs/psalm121_To_the_hills_I_lift_mine_eyes.htm view]
- * -
+*-
 
 122: My heart was glad - [http://hymnal.rcnz.org.nz/public/Songs/psalm122_My_heart_was_glad.htm view]
- * -
+*-
 
 123: To you, O LORD, I lift my eyes - [http://hymnal.rcnz.org.nz/public/Songs/psalm123_To_you,_O_LORD,_I_lift_my_eyes.htm view]
- * -
+*-
  
 124: If God the LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm124_If_God_the_LORD.htm view]
- * -
+*-
 
 125: All those who trust the LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm125_All_those_who_trust_the_LORD.htm view]
- * __~~(from Lois) Layout on this one has the same problem as Ps. 8: every time we sing it we stumble on to that 3rd st. instead of singing st. 2 in the 2nd half.~~__
- * __~~I have added extra space before st. 3 as was suggested for Ps. 53.  I think both of these will be clearer now.~~__
+*<u><s>(from Lois) Layout on this one has the same problem as Ps. 8: every time we sing it we stumble on to that 3rd st. instead of singing st. 2 in the 2nd half.</s></u>
+*<u><s>I have added extra space before st. 3 as was suggested for Ps. 53.  I think both of these will be clearer now.</s></u>
 
 
 126: When Zion's fortunes GOD restored - [http://hymnal.rcnz.org.nz/public/Songs/psalm126_When_Zion's_fortunes_GOD_restored.htm view]
- * -
+*-
 
 127: Unless the LORD builds - [http://hymnal.rcnz.org.nz/public/Songs/psalm127_Unless_the_LORD_builds.htm view]
- * __~~AZMON now noted as alternative tune.~~__
- * __~~Lydia (from Lois) Well, Lieda and I missed this one: 3rd stave, 2nd chord in the treble, needs to have the alto stem going up.~~__
+*<u><s>AZMON now noted as alternative tune.</s></u>
+*<u><s>Lydia (from Lois) Well, Lieda and I missed this one: 3rd stave, 2nd chord in the treble, needs to have the alto stem going up.</s></u>
 
 128: How blest are all who fear the LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm128_How_blest_are_all_who_fear_the_LORD.htm view]
- * -
+*-
 
 129: They have oppressed me - [http://hymnal.rcnz.org.nz/public/Songs/psalm129_They_have_oppressed_me.htm view]
- * __~~Lydia (from Lois/Lieda) Date for tune can be 1701.~~__
+*<u><s>Lydia (from Lois/Lieda) Date for tune can be 1701.</s></u>
 
 130: From out the depths I cry - [http://hymnal.rcnz.org.nz/public/Songs/psalm130_From_out_the_depths_I_cry.htm view]
- * -
+*-
+
+
+
+{{TracNotice|{{PAGENAME}}}}

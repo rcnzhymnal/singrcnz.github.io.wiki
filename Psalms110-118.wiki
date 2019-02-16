@@ -1,1 +1,6 @@
-Wrong page.  Try [wiki:Psalms111-118]
+
+Wrong page.  Try [[Psalms111-118]]
+
+
+
+{{TracNotice|{{PAGENAME}}}}

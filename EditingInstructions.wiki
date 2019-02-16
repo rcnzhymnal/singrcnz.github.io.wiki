@@ -1,18 +1,23 @@
-= How to Edit Hymnal Status Pages =
+
+== How to Edit Hymnal Status Pages ==
 
 If you want to add your own comments to a songs page first of all, read:
 
- '''''[wiki:FeedbackProcess Feedback Process]'''''
+ '''''[[FeedbackProcess| Feedback Process]]'''''
 
 Then:
- * click on "Edit This Page" at the bottom of the page you want to edit, and then add your comments under the relevant Psalm
- * click "Preview" if you want to make sure your comment looks OK.
- * click on "Submit Changes" once you're satisfied.
+*click on "Edit This Page" at the bottom of the page you want to edit, and then add your comments under the relevant Psalm
+*click "Preview" if you want to make sure your comment looks OK.
+*click on "Submit Changes" once you're satisfied.
 
 Notes:
- 1. Make sure you put a space asterix space before your comment ( * like this).  This creates a new bullet point.
- 1. When Lydia has implemented this change, she will ~~strike it through like this~~.
+#Make sure you put a space asterix space before your comment ( * like this).  This creates a new bullet point.
+#When Lydia has implemented this change, she will <s>strike it through like this</s>.
 
-== Transcribers ==
+=== Transcribers ===
 
 When you want to add a new Psalm to the wiki, you first need to check the .sib file of that song into the wiki and then notify Lydia who will create the .htm file and the link to it in the wiki.
+
+
+
+{{TracNotice|{{PAGENAME}}}}
