@@ -1,7 +1,7 @@
 
 == Feedback Process ==
 
-Also see how this ties into the ProofingProcess
+Also ~see~ how this ties into the ProofingProcess
 
 Feedback will be placed under each song on the [[Home| wiki]].  Each bullet line of feedback will be prefixed with the person or committee who must action it.  The following are possible prefixes.  '''''Make sure you type them exactly''''' so we can search for feedback that we have to do (append a single surname letter to John):
 
