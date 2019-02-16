@@ -16,8 +16,6 @@ If you place feedback for a specific person, you should also email them to let t
 
 When you have finished dealing with the feedback or correction, you '''''must''''' edit the relevant wiki page and strike it out.  You do this by placing <nowiki> <s>at the start and </s> at the end of the text</nowiki>. It is ''important'' that you strike it out instead of deleting it so that Lois can go back to check that it was implemented properly.  You can also go back to check that your own correction was dealt with.
 
-At any point, Lois can go back through the struck-out feedback and verify that it has been implemented properly.  When she has done that she will underline the struck-out text by putting <nowiki> <u> at the start and </u> at the end of the text</nowiki>. (This looks a bit like double-strikeout, <s> <u>like this</s> </u>.)
-
-
+At any point, Lois can go back through the struck-out feedback and verify that it has been implemented properly.  When she has done that she will underline the struck-out text by putting <nowiki> <u> at the start and </u> at the end of the text</nowiki>. (This looks a bit like double-strikeout, <s><u>like this</u></s>.)
 
 {{TracNotice|{{PAGENAME}}}}
