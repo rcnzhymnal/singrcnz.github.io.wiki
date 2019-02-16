@@ -1,4 +1,3 @@
-
 == Checking out the Songs repository ==
 
 This is a process that grabs all the songs from the internet onto your local computer.  You need to do this before you can add your own songs into the song repository.
@@ -7,10 +6,8 @@ This is a process that grabs all the songs from the internet onto your local com
 *Observe that you can get help by clicking on the [http://tortoisesvn.net/faq FAQ] link on that same page.
 *Install TortoiseSVN which you downloaded by double-clicking it.
 *Open My Documents and create a new folder called Hymnal (You'll put all the songs here).
-*Right-click the Hymnal folder and select "SVN Checkout".  In the bar labeled URL, type https://hymnal.rcnz.org.nz/public
+*Right-click the Hymnal folder and select "SVN Checkout".  In the bar labeled URL, type https://github.com/singrcnz/public.git
 *Click OK and your computer will check-out the repository.
 *When it is done, you can find all the songs in the folder Hymnal\Songs
-
-
 
 {{TracNotice|{{PAGENAME}}}}
