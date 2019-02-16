@@ -1,4 +1,3 @@
-
 == Copyrights Page ==
 
 You can view the [https://docs.google.com/document/d/15rftV7Lyxbl9CGfZEdsLjpTW-rp3TfRqnUCUPx2D560/edit?hl=en_US current activities relating to copyright work here]. Any committee member is free to comment in this document.
@@ -18,6 +17,7 @@ You can view the [https://docs.google.com/document/d/15rftV7Lyxbl9CGfZEdsLjpTW-r
 
 In fact, CRC confirmed for us that all of the Blue PH material is now public domain.
 
+<br/>
 '''Cressy:''' Allowed to use all of these.  Cost: nothing.  Internet and magazine publication allowed but we will add a copyright notice.  Mrs. Cressy is happy to be under the committee’s copyright policy.
 
 '''Goris:''' Allowed to use all of these.  Cost: nothing.  Internet and magazine publication allowed but we will add a copyright notice.  Rev. Goris is happy to be under the committee’s copyright policy
@@ -28,6 +28,7 @@ In fact, CRC confirmed for us that all of the Blue PH material is now public dom
 *BOW 1a words and tune permitted.
 Internet publication not allowed for these.  Magazine publication allowed with royalty.
 
+<br/>
 '''Rejoice:''' Allowed to use up to 5 songs without permission or fee.  Source must be noted as ‘Rejoice!', Hymnbook of the Presbyterian Church of Australia, G.P.O. Box 100, Sydney 2001, Australia.
 
 '''RPC:''' Permission must be requested on their form.  Cost: nothing.
@@ -40,6 +41,7 @@ Internet publication not allowed for these.  Magazine publication allowed with r
 *268: Awaiting approval.
 These may be published on the internet if it is stated that they are for private use only and for public use purely for evaluation until the final publication is available.
 
+<br/>
 '''Ward:''' Allowed to use all words verbatim.  Cost: two copies of the final publication.  Changes to some words are approved as follows
 *Ps. 3
 *Ps. 12
@@ -49,7 +51,5 @@ These may be published on the internet if it is stated that they are for private
 *Ps. 32
 A copyright message along these lines must be included in the book.  Internet or magazine publication is also allowed with the same notice:
   Psalms XX, XX*, XX are taken by permission from The Complete Book of Psalms for Singing with Study Notes (published 1991 by the Presbyterian Church of Eastern Australia, 358 Mountain Hwy, Wantirna, Victoria 3152).  Those marked with an asterisk have been amended with the kind permission of Rev Dr Rowland S. Ward, the copyright holder.
-
-
 
 {{TracNotice|{{PAGENAME}}}}
