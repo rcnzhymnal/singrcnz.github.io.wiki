@@ -48,7 +48,7 @@ Hymns (numbers from BluePH) 334, 335, 336, 337, 338, 339, 340, 341, 344, 346, 34
 *sent back to Lydia for more corrections 3/8/09
 *returned to Lois to check corrections 30/11/09
 *more corrections made by Lydia and returned to Lois 16-1-10; Batch 12 finished except for a few ongoing queries
- 
+
 Batch 13:
 
 Hymns (numbers from BluePH) 372, 373, 375, 400, 421, 422, 423, 425, 426, 430, 432, 436, 439, 441, 442, 444, 445, 446, 448, 449
@@ -196,6 +196,7 @@ Hymns (numbers from NPH) 341, 359, 374, 404, 453, 455, 466, 475, 478 (BOW 247), 
 *sent to Lois 13-7-12
 
 Batch 25:
+
 Hymns NTrin 24, 75, 239, 242, 286, 367, 443, 444, 447, 452, 469, 547, 606, 668
       OTrin 99, 192, 247, 324, 338, 368
  
@@ -289,12 +290,10 @@ Psalms 107-130
 *to Lois to check 21-12-12
 *corrections sent to Lydia (Ps. 119-130) on 4-2-13
 *checked and finalised 8-2-13
-  
+
 Psalms 131-150 plus 6 hymns
 *to Lydia to correct 11-1-13 
 *corrections sent to Lydia 4-2-13
 *all corrections made
-
-
 
 {{TracNotice|{{PAGENAME}}}}
