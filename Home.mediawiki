@@ -4,7 +4,6 @@
 [http://hymnal.rcnz.org.nz/private/trunk Main Working Repository] (or [http://hymnal.rcnz.org.nz/trac/browser/trunk repository with change tracking])
 | SttL book [http://hymnal.rcnz.org.nz/public/Songs Psalms ] / [http://hymnal.rcnz.org.nz/public/Hymns Hymns]
 | [http://hymnal.rcnz.org.nz/public/start.htm Public Website]
-| [[EmailAddresses| Committee Contacts]]
 
 List things to [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81M2RiNTRiY2Z3&hl=en_GB Review Later] <br>
 Note [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81NGhwa2trM2d0&hl=en_GB singers' feedback] on hymnal
