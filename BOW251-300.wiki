@@ -3,7 +3,7 @@
 
 Click here for EditingInstructions for this page.<br><br>
 
-For unto us a Child is born - BoW251 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_For_unto_us_a_child_is_born.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_For_unto_us_a_child_is_born.pdf download pdf]
+For unto us a Child is born - BoW251 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_For_unto_us_a_child_is_born.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_For_unto_us_a_child_is_born.pdf download pdf]
 *<u><s>Lieda (from Lois) This is in parts so does not need the 'Unison' you suggested.</s></u>
 *<u><s> Lois and Lydia (from Lieda) - do you want to make stem changes in L1,B3; L2 B1; L3,B2; L4,B3?</s></u>
 *<u><s>Lydia (from Lois) Yes, make stem changes.</s></u>
@@ -14,7 +14,7 @@ For unto us a Child is born - BoW251 - [http://hymnal.rcnz.org.nz/public/Hymns/H
 *<s><u>(from Lois) Right, we do not want the E's tied in the 2nd full bar. I suppose that is one of those uncertainties that comes up in changing to a parts version. It would be awkward, however, to add a small note (or notes) at this spot just for accompaniment, so I think leave it as is.</s></u>
 *<u><s>(from Lois) We decided to leave as is (no tie).</s></u>
 
-O Lord, how shall I meet you - BoW253 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_Lord,_how_shall_I_meet_you.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_Lord,_how_shall_I_meet_you.pdf download pdf]
+O Lord, how shall I meet you - BoW253 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_O_Lord,_how_shall_I_meet_you.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_O_Lord,_how_shall_I_meet_you.pdf download pdf]
 *<u><s> - awaiting words decision</s></u>
 *<u><s></u>Lydia (from LB) the words we decided on are NTRIN 156:1,2,4 and BOW 256:3</s>__
 *<u><s></u>Ctte (from Lois) With our choice of sts. 1,2,4 from NTrin and then BOW 3 we have messed up a progression of thought. This will need to go on review unless we can resolve it on the wiki. The problem is as follows: Sts. 1 and 2 in NTrin speak to God (and they are the same as BOW 1 and 2); st. 3 of NTrin then has a smooth transition by addressing others; but we have omitted st. 3 and jumped to st. 4 in addressing others/ourselves, and this is an awkward word flow. Then, after addressing ourselves, we come back to BOW st. 3 and address God in an unnatural followup. In short, we've brought together two different translations/versions. Possibly the simplest solution is to leave out the 3rd st. in the present transcription, ending up with BOW sts 1-3.</s>__ 
@@ -27,7 +27,7 @@ O Lord, how shall I meet you - BoW253 - [http://hymnal.rcnz.org.nz/public/Hymns/
 *<u><s>Does this need to go through proofing again? (Yes, from Lois)</s></u>
 *<u><s>(from Lois) When this gets other corrections made, it also needs the stem changes made as for PH 348; see notes there.</s></u>
 
-A great and mighty wonder - BoW256 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_A_great_and_mighty_wonder.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_A_great_and_mighty_wonder.pdf download pdf]
+A great and mighty wonder - BoW256 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_A_great_and_mighty_wonder.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_A_great_and_mighty_wonder.pdf download pdf]
 *<s><u> Note:  the wrong placement of the rests in the chorus is a glitch of the Scorch page.  The PDF shows the actual view.</u></s>
 *<s><u> Lydia, the pdf version is not there. </u></s>
 *<s><u> Now it is - Lydia </u></s>
@@ -38,14 +38,14 @@ A great and mighty wonder - BoW256 - [http://hymnal.rcnz.org.nz/public/Hymns/Hym
 *<u><s>I left 'Word' u.c. since it could well refer to Christ the Word in st. 4.</s></u>
 *<u><s>Lydia (from Lieda) needs a double bar line at end of stave 2, before refrain.</s></u>
 
-Angels we have heard on high - BoW257 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Angels_we_have_heard_on_high.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Angels_we_have_heard_on_high.pdf download pdf]
+Angels we have heard on high - BoW257 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Angels_we_have_heard_on_high.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Angels_we_have_heard_on_high.pdf download pdf]
 *<s><u>Ctte (from Lois) I notice this is transcribed as 'sweetly singing' in st. 1, but BOW and NPH have 'singing sweetly'. No one marked this. I've grown up with 'sweetly singing' in the other version, but I actually prefer BOW and NPH 'singing sweetly'.  Which is it supposed to be with this set of words? (Actually, "singing o'er the plain" of the other version is more in line with scripture than "singing through the night"!  But that is yet another issue.) </s></u>
 *<u><s> from LB - I learnt it as 'sweetly singing' but don't mind changing that to 'singing sweetly'. Whatever the majority wants is fine with me. </s></u>
 *<u><s> JohnR and Lieda (from Lois) FYI, my final decision is to credit Crown of Jesus Music rather than James Chadwick for the words, as per NPH and BOW. Lieda's info is that James Chadwick's words were a "free imitation" from the French which was then adapted by Henri Henry for Crown of Jesus Music. So I say neither Chadwick nor Henry was actually a translator as such and therefore I think NPH's credit is more correct, including the 'alt.' after Crown of Jesus Music. </s></u>
 *<u><s> JR to ctee; I think my experience is as Lieda's but I'm easy. </s></u>
 *<u><s> Ctte and Lydia (from Lois) Decision: since JR and Lieda learned 'sweetly singing' with this set of words, then let's keep it as transcribed.</u></s>
 
-All my heart this night rejoices - BoW258 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_All_my_heart_this_night_rejoices.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_All_my_heart_this_night_rejoices.pdf download pdf]
+All my heart this night rejoices - BoW258 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_All_my_heart_this_night_rejoices.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_All_my_heart_this_night_rejoices.pdf download pdf]
 *<s><u>Lois/Lieda: I think BONN needs minims at the end of the 2nd and 4th phrases - these should be at least as long as the ends of 1st and 3rd.  It's also too hard to sing otherwise. </s></u>
 *<u><s>_ Lois/Lydia (From Lieda) Yes I agree.  Go ahead and make the change. </s></u>
 *<u><s> Lieda/Lydia (from Lois) You will see that on the proof pages I have said the opposite. No, we don't want to make the change to minims, and I've explained why.</s></u>
@@ -62,20 +62,20 @@ All my heart this night rejoices - BoW258 - [http://hymnal.rcnz.org.nz/public/Hy
 *<u><s>Lieda (from Lois) Better put this back on the MSC doc, and I hope to find some more uses of it. EBELING on cyber not only has a different harmonic arrangement but a different rhythm; and I think their dotted minim was not intentional with their 4/4 time signature, considering that they don't have a dotted minim at the end. At most I'd put a fermata, but I'd like to look a little more first. It's a bit like SttL 149; we have mixed feelings about whether to write in a fermata there or not.</s></u>
 *<u><s>Lydia(from Lieda) MSC we have agreed to not add a fermata to this.</s></u>
 
-Child in the manger - BoW261 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Child_in_the_manger.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Child_in_the_manger.pdf download pdf]
+Child in the manger - BoW261 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Child_in_the_manger.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Child_in_the_manger.pdf download pdf]
 *<s><u>Lois/Lieda: the chord progression from bar 8 to bar 9 doesn't flow well - I think it's partly because the F in the G7 chord needs to resolve down to an E.  Other arrangements have Em going to Am for these bars (see NPH 269 and [http://www.hymnary.org/hymn/CCEH/84 CCEH])</u></s>
 *<u><s>(From Lieda) have sent through another version with the proofs.</u></s>
 
-Come and sing the Christmas story - BoW262 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come_and_sing_the_Christmas_story.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come_and_sing_the_Christmas_story.pdf download pdf]
+Come and sing the Christmas story - BoW262 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Come_and_sing_the_Christmas_story.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Come_and_sing_the_Christmas_story.pdf download pdf]
 *<s><u> Lieda and Lois made changes from what the tune index says.</u></s>
 *<u><s>Lydia (from Lois) Please change Michael Perry dates in the footer from b. 1942 to 1942-1996.</s></u>
 
-Come ye here in adoration - BoW263 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come_ye_here_in_adoration.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Come_ye_here_in_adoration.pdf download pdf]
+Come ye here in adoration - BoW263 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Come_ye_here_in_adoration.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Come_ye_here_in_adoration.pdf download pdf]
 *<u><s>- Lydia (from Lieda)  can you even out the spacings of the sets of quavers in Stave 1, 2nd to last bar?</s></u>
 *<u><s>JR (from Lois) I made some changes to l.c. from the BOW, but I don't think I ever had you look at these since I think I followed our rules (mostly - some tricky ones). But considering that you may like the BOW upper case if you're looking at that, I think you better check, esp. last two staves.</s></u>
 *<u><s>Lois (from JR) - I'm happy with these.</s></u>
 
-Glory to God - BoW265 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_to_God.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_to_God.pdf download pdf]
+Glory to God - BoW265 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Glory_to_God.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Glory_to_God.pdf download pdf]
 *<u><s>- Lydia and possibly Lois (from Lieda) I guess you decided against changing the tail directions of notes in the bass clef, especially the bass A and tenor E chords throughout?  The Bass notes in stave 2, bar 4 need ties and then in the last bar of stave 2 the bass clef notes need some tie (slur) adjustments and tenor needs tie to be added.    Tails in stave 4, bar6 last 2 notes in bass clef tails should go down.  Next bar needs tie on bass notes (and extend tenor slur - LH), Stave 5, bar 2 needs ties (and slur - LH) in bass clef;  Stave 9, bar 4 the slur over the bass notes needs to be lengthened to include the A. ! Schultz in the footer still needs an 't'.</s></u>
 *<u><s>Lydia/Lieda (from Lois) Yes, I thought the bass A and tenor E chords looked good, perhaps better, with the tails left the 'wrong' direction, just because of the chords on either side when they occur. I guess I'm letting my artistic opinion override the rule. But wow, did I ever miss it when I didn't notice the two chords you mention in stave 4, bar 6! </s></u>
 *<u><s>I've mostly changed tied notes to semibreves since that's much more consistent with what we normally have done.</s></u>
@@ -86,15 +86,15 @@ Glory to God - BoW265 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_to_Go
 *<u><s>Lydia (from Lois) We need to add the date of the hymnal before the copyright sign: ... Psalter Hymnal, 1987, (C) Faith Alive.... </s></u>
 *<u><s>Lydia (from Lieda) There are still some bass A and tenor E chords which need changing e.g. 2nd  and 6th chord, as well as page 2, stave 3, chords 2 and 6. </s></u>
 
-Good Christians, all rejoice - BoW267 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Good_Christians,_all_rejoice.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Good_Christians,_all_rejoice.pdf download pdf]
+Good Christians, all rejoice - BoW267 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Good_Christians,_all_rejoice.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Good_Christians,_all_rejoice.pdf download pdf]
 *-
 
-O little town of Bethlehem - BoW272 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_little_town_of_Bethlehem.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_O_little_town_of_Bethlehem.pdf download pdf]
+O little town of Bethlehem - BoW272 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_O_little_town_of_Bethlehem.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_O_little_town_of_Bethlehem.pdf download pdf]
 *<s><u> Lieda and Lois made changes to the tune index metre and also a note chnage. </u></s>
 *<u><s>Lydia (fro Lieda) tail changes in stave 3, bass clef, bar 3.</s></u> 
 *<u><s>Lydia (from L&L) tune FOREST GREEN - stave 2, 2nd to last chord notes need to be moved over o that the words line up underneath the chord. </s></u>
 
-Once in royal David's city - BoW273 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Once_in_royal_David%27s_city.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Once_in_royal_David%27s_city.pdf download pdf]
+Once in royal David's city - BoW273 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Once_in_royal_David%27s_city.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Once_in_royal_David%27s_city.pdf download pdf]
 *<s><u>Ctte (from Lois) I think we should start st. 3 with "And" rather than "For". We are skipping a st. that begins with "And" to one that begins with "For"; but the "For" doesn't follow so well without the other st. in between. The "And" does follow into our st. just as well as into the one we are omitting.</s></u>
 *<u><s> From Lieda - that's fine. </s></u>
 *<u><s> From JR; I'm fine with that also. </s></u>
@@ -105,23 +105,23 @@ Once in royal David's city - BoW273 - [http://hymnal.rcnz.org.nz/public/Hymns/Hy
 *<u><s>But yes, we missed telling you earlier that the last 2 and a half bars should be as NTRIN 225 (on wiki). Lieda and I had had back-and-forth discussion about this, so maybe I forgot what was decided. But I've checked the tune index (and MSC document, which is clearer), and it is the last 2 and a half bars that need to be corrected, as Lieda says.</s></u>
 *<u><s>Lydia (from Lois) I was mixed up. The 2nd alto note in stave 2 does need to be changed to a Bb.</s></u>
 
-Of the Father's love begotten - BoW274 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Of_the_Father%27s_love_begotten.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Of_the_Father%27s_love_begotten.pdf download pdf]
+Of the Father's love begotten - BoW274 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Of_the_Father%27s_love_begotten.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Of_the_Father%27s_love_begotten.pdf download pdf]
  <s><u> * Ctte (from Lois) We decided on the words of NTrin, and I think we read these through at the meeting before agreeing. However, Lieda and I think st. 3.2 should read "whom the ''voices'' of the prophets promised in their faithful word" (NPH and cyber) rather than "whom the ''Scriptures'' of the prophets" as NTrin has. Isn't it a bit funny to say the ''Scriptures'' of the prophets promised in their faithful word? </u></s>
 *<s><u>JR to ctee; It would not necessarily be wrong but I can't think when I've read it. Go with NPH 'voices' so far as I'm concerned. </u></s>
 *<s><u> Lydia (from Lois) Change 'scriptures' to 'voices' in st. 3.2, as per discussion above. </u></s>
 *<u><s>Lydia and Lois (from Lieda) Do we really need the long solid line after 'have' under the 5 notes? Couldn't we just have it plain as per NPH, NTRIN, VU and CP?</s></u>
 *<u><s>Lydia and Lieda (from Lois) Yes, take out the line. As an aside: it's interesting how the books all have extra hyphens for 'Redeem-er' and other words (NTRIN).</s></u>
 
-Praise God the Lord - BoW275 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_God_the_Lord.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Praise_God_the_Lord.pdf PDF]
+Praise God the Lord - BoW275 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Praise_God_the_Lord.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Praise_God_the_Lord.pdf PDF]
 *<u><s>Lydia (from L&L) please add a comma in the tune name after GOTT.  This is how it is in other books. (This, and the next item, will also be marked in the proofing copy, Batch 30.)</s></u>
 *<u><s>Lydia (from Lois) We also want the metre changed to CM with repeat.</s></u>
 
-See in yonder manger low - BoW281 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_See_in_yonder_manger_low.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_See_in_yonder_manger_low.pdf PDF]
+See in yonder manger low - BoW281 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_See_in_yonder_manger_low.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_See_in_yonder_manger_low.pdf PDF]
 *<u><s>Ctte (from Lois) We may have to check that we have the words transcribed as we intended them to be. I'm having Lydia change st. 5 and omit st. 6 as per BOW.</s></u>
 *<u><s>Lydia (from Lieda) double bar-line needed at end of stave 2, before Refrain.</s></u>
 
-Go, tell it on the mountain - BoW282 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Go_tell_it_on_the_mountain.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Go_tell_it_on_the_mountain.pdf download pdf]
-*<s><u> Lois/Lieda: this arrangement has slight changes with what I think is more usual [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Go_tell_it_on_the_mountain_Lydia.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Go_tell_it_on_the_mountain_Lydia.pdf download pdf]</u></s>
+Go, tell it on the mountain - BoW282 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Go_tell_it_on_the_mountain.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Go_tell_it_on_the_mountain.pdf download pdf]
+*<s><u> Lois/Lieda: this arrangement has slight changes with what I think is more usual [http://hymnal.rcnz.org.nz/Hymns/Hymn_Go_tell_it_on_the_mountain_Lydia.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Go_tell_it_on_the_mountain_Lydia.pdf download pdf]</u></s>
 *<s><u>(From Lieda) have sent through another version with proofs.</u></s>
 *<u><s> Lydia (from Lieda) last 2 crotchets, bass clef, last bar, could you even out the crochet spacings a bit, please?</s></u>
 *<u><s>Lydia (from Lois) You've crossed out the above correction, but have you actually changed the crotchet spacings in that last bar?</s></u>
@@ -131,22 +131,22 @@ Go, tell it on the mountain - BoW282 - [http://hymnal.rcnz.org.nz/public/Hymns/H
 *<u><s>Lydia and Lieda (from Lois) I've checked the slurs above. I would like to reverse the request for the three slurs in the bass, though I see you've already done them. We discussed these, Lieda, and originally decided not to have slurs in the bass at these points for the style of the music. I am following other versions (such as I have!) on this reversal from what you request. We did justify, at the time, some slurs we did put in, and I still like those. But IF we changed anything, we should remove some of them rather than add the bass ones.</s></u>
 *<u><s>Ok, slurs removed again.</s></u>
 
-As with gladness men of old - BoW283 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_As_with_gladness_men_of_old.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_As_with_gladness_men_of_old.pdf PDF]
+As with gladness men of old - BoW283 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_As_with_gladness_men_of_old.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_As_with_gladness_men_of_old.pdf PDF]
 *<u><s>Lydia (from Lois) Word changes are now confirmed with emails after the ctte mtg 2-10-12. We have gone back to the word decision in column Q which says to use NTRIN (as you've done) but with bracketed words from column N. (Oh dear, I see Column Q has been changed with our decision from the last meeting and doesn't say that anymore.) Anyway, use the bracketed words from Column N, and Elrike will be updating the subs doc. The bracketed words are: st. 1 'Lord' instead of 'God'; st. 2 "sped, Saviour, to thy lowly bed,"; st. 3 "at thy cradle rude and bare" rather than what the subs decision said. If in doubt, check subs doc, column N, and I hope we don't end up confused.)</s></u>
 *<u><s>Also, change the hymn title.</s></u>
 *<u><s>What do I change in the hymn title?</s></u>
 *<u><s>(from Lois) I can't for the life of me think what was behind that request.</s></u>
 
-Songs of thankfulness and praise - BoW290 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Songs_of_thankfulness_and_praise.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Songs_of_thankfulness_and_praise.pdf PDF]
+Songs of thankfulness and praise - BoW290 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Songs_of_thankfulness_and_praise.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Songs_of_thankfulness_and_praise.pdf PDF]
 *-
 
-Ride on, ride on in majesty - BoW293 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Ride_on,_ride_on_in_majesty.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Ride_on,_ride_on_in_majesty.pdf download pdf]
+Ride on, ride on in majesty - BoW293 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Ride_on,_ride_on_in_majesty.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Ride_on,_ride_on_in_majesty.pdf download pdf]
 *<u><s>Lydia (from Lois) The first initial 'B' in the tune footer also needs to be changed to Bryan.</s></u>
 
-Glory be to Jesus -BoW296 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_be_to_Jesus.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_Glory_be_to_Jesus.pdf PDF]
+Glory be to Jesus -BoW296 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_Glory_be_to_Jesus.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_Glory_be_to_Jesus.pdf PDF]
 *-
 
-My song is love unknown - BoW297 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_My_song_is_love_unknown.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_My_song_is_love_unknown.pdf download pdf]
+My song is love unknown - BoW297 - [http://hymnal.rcnz.org.nz/Hymns/Hymn_My_song_is_love_unknown.htm view] [http://hymnal.rcnz.org.nz/Hymns/Hymn_My_song_is_love_unknown.pdf download pdf]
 *<s><u>JohnR (from Lois) You asked on the proofing copies whether we had considered a descant. Yes, Lieda and I looked at the descant but decided it was not very good for congregational singing. </s></u>
 *<u><s>JR to Lois; I'll take  your word for it.</s></u>
 *<u><s>Ctte (from Lois) In st. 5 - in which we already have changed around the words! - I have noticed that NTrin has "Yet willing he to suffering goes" rather than "cheerful he". Isn't 'willing' a better rendition both scripturally and logically? (Was he really cheerful in going to his suffering?) Compare with the "willingly" of HfTC, though those words are not what we are using because of the rest of the line.</s></u>
@@ -171,8 +171,8 @@ My song is love unknown - BoW297 - [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_
 
 *<u><s>Lydia (from Lois) When you add the footnote (2-10-12), put it after the comma after 'love unknown' since it applies to the whole phrase.</s></u>
 
-There is a green hill far away - BoW299 -  [http://hymnal.rcnz.org.nz/public/Hymns/Hymn_There_is_a_green_hill_far_away.htm view] 
-[http://hymnal.rcnz.org.nz/public/Hymns/Hymn_There_is_a_green_hill_far_away.pdf download pdf]
+There is a green hill far away - BoW299 -  [http://hymnal.rcnz.org.nz/Hymns/Hymn_There_is_a_green_hill_far_away.htm view] 
+[http://hymnal.rcnz.org.nz/Hymns/Hymn_There_is_a_green_hill_far_away.pdf download pdf]
 *-
 
 

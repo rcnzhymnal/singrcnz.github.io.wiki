@@ -3,49 +3,49 @@
 
 Click here for EditingInstructions for this page.<br><br>
 
-41: Blest is the one - [http://hymnal.rcnz.org.nz/public/Songs/psalm041_Blest_is_the_one.htm view]
+41: Blest is the one - [http://hymnal.rcnz.org.nz/Songs/psalm041_Blest_is_the_one.htm view]
 *<u><s>Lydia: it plays slightly slowly</s></u>
 *-
 
-42: As a deer in want of water - [http://hymnal.rcnz.org.nz/public/Songs/psalm042_As_a_deer_in_want_of_water.htm view]
+42: As a deer in want of water - [http://hymnal.rcnz.org.nz/Songs/psalm042_As_a_deer_in_want_of_water.htm view]
 *-
 
-42b: As pants the hart - [http://hymnal.rcnz.org.nz/public/Songs/psalm042b_As_pants_the_hart.htm view]
+42b: As pants the hart - [http://hymnal.rcnz.org.nz/Songs/psalm042b_As_pants_the_hart.htm view]
 *-
 
-43b: Come! Vindicate me, O my God! - [http://hymnal.rcnz.org.nz/public/Songs/psalm043b_Come_Vindicate_me,_O_my_God!.htm view]
+43b: Come! Vindicate me, O my God! - [http://hymnal.rcnz.org.nz/Songs/psalm043b_Come_Vindicate_me,_O_my_God!.htm view]
 *-
 
-44: O God, we have heard - [http://hymnal.rcnz.org.nz/public/Songs/psalm044_O_God,_we_have_heard.htm view]
+44: O God, we have heard - [http://hymnal.rcnz.org.nz/Songs/psalm044_O_God,_we_have_heard.htm view]
 *<u><s>Lydia, we are changing all 'nought' to 'naught'. Please change in st. 6.3.</s></u>
 
-45: A noble theme inspires my heart - [http://hymnal.rcnz.org.nz/public/Songs/psalm045_A_noble_theme_inspires_my_heart.htm view]
+45: A noble theme inspires my heart - [http://hymnal.rcnz.org.nz/Songs/psalm045_A_noble_theme_inspires_my_heart.htm view]
 *-
 
-46: God is our refuge and our strength - [http://hymnal.rcnz.org.nz/public/Songs/psalm046_God_is_our_refuge_and_our_strength.htm view]
+46: God is our refuge and our strength - [http://hymnal.rcnz.org.nz/Songs/psalm046_God_is_our_refuge_and_our_strength.htm view]
 *<u><s>Lydia (from Lois) In penultimate bar beat 2 change the alto to an A (since we changed the bass to be like PH).</s></u>
 
-47: Clap your hands and shout! - [http://hymnal.rcnz.org.nz/public/Songs/psalm047_Clap_your_hands_and_shout!.htm view]
+47: Clap your hands and shout! - [http://hymnal.rcnz.org.nz/Songs/psalm047_Clap_your_hands_and_shout!.htm view]
 *<u><s>- Does the text date need to change with the word change in st 1?</s></u>
 *<u><s> Lydia (from Lieda)  note from William Helder not to add revised or altered to the footer please.  He said the words we originally used in our provisional were, in his mind,  just a draft anyway!  (Lieda has email from WH - 17th July 2012)</s></u>
 *<u><s>So I've changed the date in the footer to 2012, rather than 2007 for the text.</s></u>
 *<u><s>(from Lois) Based on his final reply 1 August 2012, we will have you remove "Helder Genevans" from the footer, and the date will be 2009 (which was when he wrote the final version). This will also be marked in the proofing copy.</s></u>
 
-47b: All nations, clap your hands - [http://hymnal.rcnz.org.nz/public/Songs/psalm047b_All_nations,_clap_your_hands.htm view]
+47b: All nations, clap your hands - [http://hymnal.rcnz.org.nz/Songs/psalm047b_All_nations,_clap_your_hands.htm view]
 *-
 
-48: Great is the LORD our God - [http://hymnal.rcnz.org.nz/public/Songs/psalm048_Great_is_the_LORD_our_God.htm view]
+48: Great is the LORD our God - [http://hymnal.rcnz.org.nz/Songs/psalm048_Great_is_the_LORD_our_God.htm view]
 *<u><s>Lieda and JohnR (from Lois) I am planning to change the credit for sts. 4-6 of Ps. 48 unless you see a reason not to. I want to put "st. 4-6 Psalter Hymnal, 1957, rev." The NPH used the Psalter 1887, revised that in their 1987 NPH, and we changed theirs! as you'll see from the present footer. But if you look at the differences in sts. 4-6, apart from changed pronouns there are only a couple of places where we followed the NPH ('your people' in 4.3 and 'all' in 5.4). Instead, we made our own changes and/or reverted in a couple of places to the PH. So we didn't really use the 1987 revision and alter that. (Note that our copyright permissions from Faith Alive include only the first 2 sts., so that doesn't affect the decision on sts. 4-6.) </s></u>
 *<u><s> Lois (from JR) Sounds good to me. Go ahead.</s></u>
 *<u><s>Lois (from Lieda) I agree</s></u>
 *<u><s>Lydia (from Lois) For stanzas 4-6 in the footer put "st. 4-6 Psalter Hymnal, 1957, rev." as per above discussion.</s></u>
 *<u><s>Lydia (from Lois) You could slant the beam in the treble clef in stave 2.</s></u>
 
-49: Listen to me, all you peoples - [http://hymnal.rcnz.org.nz/public/Songs/psalm049_Listen_to_me,_all_you_peoples.htm view]
+49: Listen to me, all you peoples - [http://hymnal.rcnz.org.nz/Songs/psalm049_Listen_to_me,_all_you_peoples.htm view]
 *<u><s>layout changed for stanza 7</s></u>
 *<u><s>Lydia (from Lois) We are happy with this version. You will need to remove the dal segno sign and the reference to st. 7 on the first page. But we are also thinking about changing this to Ab, so perhaps wait. (Later - no change)</s></u>
 
-50: The mighty God and sovereign LORD - [http://hymnal.rcnz.org.nz/public/Songs/psalm050_The_mighty_God_and_sovereign_LORD.htm view]
+50: The mighty God and sovereign LORD - [http://hymnal.rcnz.org.nz/Songs/psalm050_The_mighty_God_and_sovereign_LORD.htm view]
 *<u><s>Lydia (from Lois) I think I should have marked a semicolon before "rev. Marie..."; I will check before you change it.</s></u>
 
 

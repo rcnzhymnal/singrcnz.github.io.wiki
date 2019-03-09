@@ -3,25 +3,25 @@
 
 Click here for EditingInstructions for this page.<br><br>
 
-21: O LORD, in your strength - [http://hymnal.rcnz.org.nz/public/Songs/psalm021_O_LORD,_in_your_strength.htm view]
+21: O LORD, in your strength - [http://hymnal.rcnz.org.nz/Songs/psalm021_O_LORD,_in_your_strength.htm view]
 *<u><s>Lydia (from BP via BH): scots have asked for a note in the footer: "Re the changes to tune Exultation, we would ask that you add "slightly altered" to the tune credit.'</s></u>
 *<u><s>Lydia (from BH): The layout is clear with the "go to v4" bit - though takes getting used to.  However, even after knowing it for a while people still slip into the pattern of the tune ending and skip v4.  I proposed that you expand staff 4 a bit so that the last word spills onto the next staff.  That way the last word of v3 and v6 will flow right on into v4/7.  Then get rid of the "go to v4/6" bit and get rid of the verse numbers v4 and v7, and instead, put an italics at the end of the other verses that says "next verse"</s></u>
 *<u><s>(from Lois) I just saw this note so thought I would comment now. I think Lieda and I were going to look at layout on this, so we'll keep Berwyn's suggestion in mind. What do you think about whether that would be more clear, Lydia?</s></u>
 *<u><s>(from Lydia) possibly that would be clearer - it should be easy enough to lay out that way for you to see if you're interested.</s></u> 
 *<u><s> here is an alternate layout</s></u>
-[http://hymnal.rcnz.org.nz/public/Songs/psalm021_O_LORD,_in_your_strength_alt_layout.pdf PDF]~~
+[http://hymnal.rcnz.org.nz/Songs/psalm021_O_LORD,_in_your_strength_alt_layout.pdf PDF]~~
 *<u><s>I have changed this to the alternate layout now - it will need proofing again, especially on spacing and hyphens.</s></u>
 
-22: My God, my God - [http://hymnal.rcnz.org.nz/public/Songs/psalm022_My_God,_my_God.htm view]
+22: My God, my God - [http://hymnal.rcnz.org.nz/Songs/psalm022_My_God,_my_God.htm view]
  
 *<u><s>Lieda (from Lois) Whenever I play this, it seems that the bass note at the start of the penultimate bar should be a minim low D instead of jumping up to be a unison B with tenor on the first beat.</s></u> <u><s>I believe that is what the cyber music would imply too, though it is not written clearly.</s></u>
 *<u><s> Lydia (from Lois) Lieda has agreed in our MSC exchange that this should be changed as described above. Please do.</s></u>
 
-22b: Amid the thronging worshippers - [http://hymnal.rcnz.org.nz/public/Songs/psalm022b_Amid_the_thronging_worshippers.htm view]
+22b: Amid the thronging worshippers - [http://hymnal.rcnz.org.nz/Songs/psalm022b_Amid_the_thronging_worshippers.htm view]
 *<u><s>(from Lois) As confirmed by JR and Lieda, "Amid ..." is now 22c and "The ends of all the earth" is 22b.</s></u>
 *<u><s>Also confirmed by JR is that 'Lord' in 'Lord of lords' will remain 'Lord', not LORD.</s></u>
 
-23: The LORD's my shepherd - [http://hymnal.rcnz.org.nz/public/Songs/psalm023_The_LORD's_my_shepherd.htm view]
+23: The LORD's my shepherd - [http://hymnal.rcnz.org.nz/Songs/psalm023_The_LORD's_my_shepherd.htm view]
 
 *-
 
@@ -29,38 +29,38 @@ Click here for EditingInstructions for this page.<br><br>
 *<u><s>Lydia: (from Berwyn) This plays back in some funny vibrafone sound.</s></u>
    <u><s>Playback is slightly too fast</s></u>
 
-24: The earth and the riches - [http://hymnal.rcnz.org.nz/public/Songs/psalm024_The_earth_and_the_riches.htm view]
+24: The earth and the riches - [http://hymnal.rcnz.org.nz/Songs/psalm024_The_earth_and_the_riches.htm view]
 *-
 
-25: LORD, I lift my soul to thee - [http://hymnal.rcnz.org.nz/public/Songs/psalm025_LORD,_I_lift_my_soul_to_thee.htm view]
-*<s>- alternate tune that committee wants to try - [http://hymnal.rcnz.org.nz/public/Hymns/LORD,_I_lift_my_soul_to_thee.htm view] [http://hymnal.rcnz.org.nz/public/Hymns/LORD,_I_lift_my_soul_to_thee.pdf PDF]</s>
+25: LORD, I lift my soul to thee - [http://hymnal.rcnz.org.nz/Songs/psalm025_LORD,_I_lift_my_soul_to_thee.htm view]
+*<s>- alternate tune that committee wants to try - [http://hymnal.rcnz.org.nz/Hymns/LORD,_I_lift_my_soul_to_thee.htm view] [http://hymnal.rcnz.org.nz/Hymns/LORD,_I_lift_my_soul_to_thee.pdf PDF]</s>
 *<u><s>Ctte (from Lois) Lieda and I have agreed on a layout that includes the extra tune. Following a definite decision I will need to give it another go-over for potential introduced mistakes.</s></u>
  <u><s>Lydia (from Lois) Meanwhile you can go ahead and fine-tune it. Please change the intro for the alternative tune to be only the first line. On a tune that everyone claims is repetitive and well known we certainly do not need two lines of intro.</s></u>
 *<u><s>Lydia (from Lieda)  bass clef tails need changing - chords 5 and 6 in staves 1 and 2 -  for tune IN MEMORIAM</s></u>
 *<u><s>Lydia (from Lois) In the footer for the alternative tune it should have a semicolon after 'melody' if we stick to what we've been doing.</s></u>
 
-25b: LORD, to you my soul is lifted - [http://hymnal.rcnz.org.nz/public/Songs/psalm025b_LORD,_to_you_my_soul_is_lifted.htm view]
+25b: LORD, to you my soul is lifted - [http://hymnal.rcnz.org.nz/Songs/psalm025b_LORD,_to_you_my_soul_is_lifted.htm view]
 *-
 
-26: LORD, speak for me, for I am yours - [http://hymnal.rcnz.org.nz/public/Songs/psalm026_LORD,_speak_for_me,_for_I_am_yours.htm view]
+26: LORD, speak for me, for I am yours - [http://hymnal.rcnz.org.nz/Songs/psalm026_LORD,_speak_for_me,_for_I_am_yours.htm view]
 *<u><s>Lydia: (from Berwyn) Playback way too slow</s></u>
 *<u><s>Ctte: (from Lydia) does the text credit need to say 'alt.' since 'steady' is changed to 'steadfast'</s></u>
 
 
-27: Jehovah is my light - [http://hymnal.rcnz.org.nz/public/Songs/psalm027_Jehovah_is_my_light.htm view]
+27: Jehovah is my light - [http://hymnal.rcnz.org.nz/Songs/psalm027_Jehovah_is_my_light.htm view]
 *<u><s>Lydia: (from Berwyn) Playback slightly too slow</s></u>
 *<u><s>JohnR (from Lois) I agree. Very bad. Go ahead and change it.</s></u> <u><s>Oh dear, I seem to have deleted your comments. They were in relation to st.8.4 changing sg path to plural paths. (from Lois: never mind, it is corrected)</s></u>
 *<u><s> Lydia (from Lois) In stanza 10 please add a space between 'be' and the ellipsis, which is what we have in Ps. 139:6. This probably could be done either way, but we want them both the same, and that is JR's preference.</s></u>
 
-28: To you, O LORD, I cry - [http://hymnal.rcnz.org.nz/public/Songs/psalm028_To_you,_O_LORD,_I_cry.htm view]
+28: To you, O LORD, I cry - [http://hymnal.rcnz.org.nz/Songs/psalm028_To_you,_O_LORD,_I_cry.htm view]
 *<u><s>Lydia (from Lois) I just noticed when singing this that the metre is incorrect. In the PH it should have been SM with repeat. But with our words it needs to be corrected to 66 86 86.</s></u>
 
 
-29: O give to Jehovah, you sons - [http://hymnal.rcnz.org.nz/public/Songs/psalm029_O_give_to_Jehovah,_you_sons.htm view]
+29: O give to Jehovah, you sons - [http://hymnal.rcnz.org.nz/Songs/psalm029_O_give_to_Jehovah,_you_sons.htm view]
 *-
  
 
-30: O LORD, I will exalt your name - [http://hymnal.rcnz.org.nz/public/Songs/psalm030_O_LORD,_I_will_exalt_your_name.htm view]
+30: O LORD, I will exalt your name - [http://hymnal.rcnz.org.nz/Songs/psalm030_O_LORD,_I_will_exalt_your_name.htm view]
 *-
 
 
