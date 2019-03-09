@@ -1,7 +1,7 @@
 
 == Transcribing Songs ==
 
-Transcribe a song into Sibelius using the layout rules specified in the [https://github.com/singrcnz/private/tree/master/General Layout Rulings].
+Transcribe a song into Sibelius using the layout rules specified in the [https://github.com/singrcnz/private/blob/master/General/Layout%20rulings.doc Layout Rulings] (accessible only to people with access to the private working repository).
 
 Note: Make sure you use the RCNZ House Style.  How to do that is documented in the Hymn Layout Rules document in an appendix.
 
