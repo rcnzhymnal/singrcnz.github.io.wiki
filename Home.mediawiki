@@ -2,7 +2,7 @@
 == NZ Psalter Hymnal Wiki ==
 
 [https://github.com/login?return_to=%2Fsingrcnz%2Fprivate Main Working Repository]
-| SttL book [http://hymnal.rcnz.org.nz/Songs/index.html Psalms ] / [http://hymnal.rcnz.org.nz/Hymns/index.html Hymns]
+| SttL book original scores: [http://hymnal.rcnz.org.nz/Songs/index.html Psalms ] / [http://hymnal.rcnz.org.nz/Hymns/index.html Hymns]
 | [http://hymnal.rcnz.org.nz Public Website]
 
 List things to [https://docs.google.com/Doc?docid=0AW9nw-jA9R_fZHM2Z2tzNF81M2RiNTRiY2Z3&hl=en_GB Review Later] <br>
