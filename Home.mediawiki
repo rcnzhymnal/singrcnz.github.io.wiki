@@ -1,7 +1,7 @@
 <!-- This wiki was converted from Trac by https://www.mediawiki.org/w/index.php?oldid=2103135 -->
 == NZ Psalter Hymnal Wiki ==
 
-[https://github.com/login?return_to=%2Fsingrcnz%2Fprivate Main Working Repository] (Requires admin to set up a GitHub login for you)
+[https://github.com/login?return_to=%2Fsingrcnz%2Fprivate Main Working Repository] (Requires admin to add your GitHub login)
 
 SttL book original scores: [http://hymnal.rcnz.org.nz/Songs/index.html Psalms ] / [http://hymnal.rcnz.org.nz/Hymns/index.html Hymns]
 | [http://hymnal.rcnz.org.nz Public Website]
