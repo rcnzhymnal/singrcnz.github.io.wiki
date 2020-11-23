@@ -9,4 +9,3 @@ After transcribing, [[commit| commit the songs to the repository]]
 
 
 
-{{TracNotice|{{PAGENAME}}}}

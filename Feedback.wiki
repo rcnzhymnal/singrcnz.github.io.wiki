@@ -25,4 +25,3 @@ BH impression: more importantly, I have the impression that we've been sloppy on
 
 
 
-{{TracNotice|{{PAGENAME}}}}

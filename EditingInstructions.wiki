@@ -20,4 +20,3 @@ When you want to add a new Psalm to the wiki, you first need to check the .sib f
 
 
 
-{{TracNotice|{{PAGENAME}}}}

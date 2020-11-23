@@ -186,7 +186,7 @@ my $is_zaks_own_wiki = 0;
   open(NEW_PAGE, ">$outfile_name");
   print NEW_PAGE "$page->{title}\n";
   print NEW_PAGE $page->{content};
-  print NEW_PAGE "\n\n\n\n{{TracNotice|{{PAGENAME}}}}";
+  print NEW_PAGE "\n\n\n\n";
 
   close(NEW_PAGE);
   

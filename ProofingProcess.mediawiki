@@ -32,4 +32,3 @@ Proofing is conducted in two stages: a round-robin stage and a wiki stage.
 
 See also [[FeedbackProcess| FeedbackProcess]]
 
-{{TracNotice|{{PAGENAME}}}}

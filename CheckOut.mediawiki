@@ -10,4 +10,3 @@ This is a process that grabs all the songs from the internet onto your local com
 *Click OK and your computer will check-out the repository.
 *When it is done, you can find all the songs in the folder Hymnal\Songs
 
-{{TracNotice|{{PAGENAME}}}}

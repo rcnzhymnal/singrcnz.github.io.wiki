@@ -18,4 +18,3 @@ When you have finished dealing with the feedback or correction, you '''''must'''
 
 At any point, Lois can go back through the struck-out feedback and verify that it has been implemented properly.  When she has done that she will underline the struck-out text by putting <nowiki> <u> at the start and </u> at the end of the text</nowiki>. (This looks a bit like double-strikeout, <s><u>like this</u></s>.)
 
-{{TracNotice|{{PAGENAME}}}}

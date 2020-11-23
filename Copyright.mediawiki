@@ -52,4 +52,3 @@ These may be published on the internet if it is stated that they are for private
 A copyright message along these lines must be included in the book.  Internet or magazine publication is also allowed with the same notice:
   Psalms XX, XX*, XX are taken by permission from The Complete Book of Psalms for Singing with Study Notes (published 1991 by the Presbyterian Church of Eastern Australia, 358 Mountain Hwy, Wantirna, Victoria 3152).  Those marked with an asterisk have been amended with the kind permission of Rev Dr Rowland S. Ward, the copyright holder.
 
-{{TracNotice|{{PAGENAME}}}}
